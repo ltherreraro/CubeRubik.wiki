@@ -30,3 +30,4 @@ El proyecto consiste en un robot con la capacidad para solucionar cubos Rubik au
  
 **PLAN DE TRABAJO**
 
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/Plan%2520de%2520Trabajo.pdf.png)
