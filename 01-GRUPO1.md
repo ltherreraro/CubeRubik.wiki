@@ -32,11 +32,11 @@
 
  
 ## Descripción de la caja Funcional  (in/out)
-WIFI:MRF24WG0MA/MB
+##WIFI:MRF24WG0MA/MB
 ![](https://github.com/ltherreraro/CubeRubik/blob/6e50746f5b38384ad163eac232d13ab088407790/HW/01GRUPO1/03document/WIFI-diagrama%20de%20bloques.JPG)
 
 ## Mapa de memoria:
-WIFI:MRF24WG0MA/MB
+##WIFI:MRF24WG0MA/MB
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/WIFI-mapa%20memoria.JPG)
 
 
