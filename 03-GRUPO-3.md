@@ -2,31 +2,31 @@
 
 ## Integrantes del equipo de trabajo:
 
-## 1 MARIA CAMILA TERESA ABRIL BUITRAGO (mtabrilb@unal.edu.co)
-## 2 HAROLD FRANCISCO CAMPOS PATIÑO (hfcamposp@unal.edu.co)
-## 3 SERGIO ANDRES LOZANO AVILA (sealozanoav@unel.edu.co)
+### 1 MARIA CAMILA TERESA ABRIL BUITRAGO (mtabrilb@unal.edu.co)
+### 2 HAROLD FRANCISCO CAMPOS PATIÑO (hfcamposp@unal.edu.co)
+### 3 SERGIO ANDRES LOZANO AVILA (sealozanoav@unel.edu.co)
 
-### DESCRIPCIÓN GENERAL DEL SISTEMA
+## DESCRIPCIÓN GENERAL DEL SISTEMA
 
 El proyecto consiste en un robot con la capacidad para solucionar cubos Rubik automáticamente, este robot emplea 4 pinzas, 8 servo motores sg90 controlado por PWM, engranajes, una cámara OV2640DS de 2MP, un servo controlador pololu mini de 12 canales, una memoria sd e inteligencia artificial, la cual se encargará de determinar los pasos necesarios para la solución del cubo Rubik. 
 
-### DESCRIPCION PERIFERICOS 
+## DESCRIPCION PERIFERICOS 
 
-## CAMARA OV2640DS
+### CAMARA OV2640DS
  La cámara se encarga de la captura de imagen inicial de las 6 caras del cubo en su estado revuelto para el posterior análisis de la posición de los colores.   
 
 _CAJA FUNCIONAL (IN/OUT) camara_
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/camara.png)
 
-## MEMORIA SD
+### MEMORIA SD
  Esta memoria se empleará para el almacenamiento de las imágenes tomadas por la cámara o para almacenar la información necesaria para la solución del cubo Rubik, emplea protocolo SCCB (serial camera control bus). 
 
 _CAJA FUNCIONAL (IN/OUT) micro SD_
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/sd.png)
 
-_PROTOCOLO SPI_
+**_PROTOCOLO SPI_**
 
 El protocolo SPI se compone de un bus de cuatro lineas las cuales son:
 
@@ -37,11 +37,11 @@ El protocolo SPI se compone de un bus de cuatro lineas las cuales son:
 
 La linea de reloj CLK es generada por el dispositivo maestro para sincronizar el intercambio de datos. La linea marcada como MOSI es la linea por medio de la cual el dipositivo maestro le envia datos al esclavo. La linea marcada como MISO permite el envio de datos desde el esclavo hacia el maestro. CS suspende o permite la comunicación entre el Maestro y el Esclavo.  
 
-##SERVOMOTORES sg90
+###SERVOMOTORES sg90
 
  Se encargan del movimiento de los brazos o pinzas del robot para el armado del cubo Rubik.   
 
-## MODULO BLUETOOTH
+### MODULO BLUETOOTH
  Se empleara para intercambiar información entre el modulo bluetooth y la FPGA utilizando el protocolo de comunicación UART (Universal Asynchronous Receiver-Transmitter, en español: Transmisor-Receptor Asíncrono Universal, se encarga de controlar los puertos y dispositivos serie)
 
 _MODO DE TRANSMISION BT_
@@ -54,6 +54,7 @@ _CAJA FUNCIONAL (IN/OUT) BT_
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/bluetooth%203.png)
 
+###GPIO
 
  
 **PLAN DE TRABAJO**
