@@ -47,4 +47,5 @@ WIFI: MRF24WG0MA/MB
 ##
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/WIFI-mapa%20memoria.JPG)
 
-
+## Cronograma De Trabajo
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/cronograma.JPG)
