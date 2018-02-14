@@ -11,14 +11,14 @@
 * Comunicación inalámbrica a aplicación de solución del estado del cubo rubik
 * Solución de cubo de rubik
 
-## Camara
+## Camara(I2C)
 ### OV7670
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-14%20a%20la(s)%2012.34.17%20a.m..png)
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-14%20a%20la(s)%2012.34.12%20a.m..png)
 
-## Servo
+## Servo(PWM)
 ### MG996R
 
 El PWM (pulse-width modulation) es la modulación del ancho de un pulso de una señal. Esto se emplea para el envio de información o para el control de la energía que se envía a un sistema.
@@ -27,13 +27,13 @@ En el caso del servo motor el PWM se usa para decirle al dispositivo la posició
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-13%20a%20la(s)%2010.14.04%20p.m..png)
 
-## Bluetooth
+## Bluetooth(UART)
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Captura%20de%20pantalla%202018-02-13%20a%20la(s)%2011.33.44%20p.m..png)
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-13%20a%20la(s)%203.16.35%20p.m..png)
 
-## Tarjeta SD
+## Tarjeta SD(PSI)
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-14%20a%20la(s)%2012.02.32%20a.m..png)
 
