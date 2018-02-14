@@ -37,8 +37,14 @@ El protocolo UART es un protocolo Half-duplex serial, este protocolo es asíncro
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/bloques-2.png)
 ## Descripción de la caja Funcional  (in/out) Camara
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/bloques3.png)
+
+
 ## Descripción de la caja Funcional  (in/out) GPIO
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/IMG_20180214_083725.jpg)
+
+### Puente H:
+El Puente H L298N trabaja únicamente con 4 Transistores tipo BJT junto con 4 compuertas AND. Basicamente las compuertas sirven como un Enable para controlar la rotación de los motores, de la misma manera hay dos input que sirven para elegir la dirección en la que debe girar el motor.
+ 
 ## Descripción de la caja Funcional  (in/out) Puente H
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/IMG_20180214_084155.jpg)
 
