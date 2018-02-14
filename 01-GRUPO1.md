@@ -19,7 +19,7 @@
 - La información se enviaría por medio de WIFI (MRF24WG0MA-MB) a un computador.
 ![](https://github.com/ltherreraro/CubeRubik/blob/6e50746f5b38384ad163eac232d13ab088407790/HW/01GRUPO1/03document/WIFI-diagrama%20de%20bloques.JPG)
 
-![](https://github.com/ltherreraro/CubeRubik/blob/6e50746f5b38384ad163eac232d13ab088407790/HW/01GRUPO1/03document/WIFI-mapa%20de%20memoria.JPG)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/WIFI-mapa%20de%20memoria.JPG)
 
 - La información llegaría a un computador y se ingresaría a el programa Cube explorer 5.13, el programa arrojará un algoritmo (archivo de texto) para resolver el cubo. Se enviaría esta información de regreso a nuestro sistema.
 
