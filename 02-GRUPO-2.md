@@ -21,6 +21,10 @@ El protocolo SPI es un protocolo de comunicaciones entre circuitos digitales, de
 El envió de datos empieza enviando el bit más significativo y en la recepción de datos el primer bit enviado es el menos significativo.
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/modos.png)
 
+### Bluetooth y el protocolo UART
+El modulo BlueTooth HC-06 utiliza el protocolo UART RS 232 serial. Permite una variedad de baudios tales como: 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200.
+El protocolo UART es un protocolo Half-duplex serial, este protocolo es asíncrono, el esclavo y el maestro no tienen la misma frecuencia de reloj, la tasa de bits enviada se mide en baudios, cantidad que debe ser la misma en esclavo y maestro.
+
 ## Descripción de la caja Funcional  (in/out) SD
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/bloques.png)
 ## Descripción de la caja Funcional  (in/out) Bluetooth
