@@ -6,4 +6,4 @@
 
 ### 2 HAROLD FRANCISCO CAMPOS PATIÑO (hfcamposp@unal.edu.co)
 
-### 3 SERGIO ANDRES LOZANO AVILA (seallozanoav@unel.edu.co)
+### 3 SERGIO ANDRES LOZANO AVILA (sealozanoav@unel.edu.co)
