@@ -23,7 +23,8 @@
 
 - Finalmente esta información se enviara a los servo motores que realizarán los movimientos correspondientes.
 
-
+## Descripción de perifericos del sistema
+#Servomotor: Se escogió un servomotor AR-3606HB por ser un motor de rapida (71RPM) y continua rotación (360°) que además posee una fuerza considerable para este tipo de aplicaciones (0.66 N-m).
  
 ## Descripción de la caja Funcional  (in/out)
 
