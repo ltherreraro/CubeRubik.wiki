@@ -30,10 +30,10 @@
 ## Descripción de la caja Funcional  (in/out)
 
 SERVOMOTOR AR-3606HB
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/camara.png)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/servod.png)
 
 CAMARA MOSFET OV2640
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/servod.png)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/camara.png)
 
 
 WIFI: MRF24WG0MA/MB
