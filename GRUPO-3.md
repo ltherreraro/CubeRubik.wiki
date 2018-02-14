@@ -27,6 +27,8 @@ El proyecto consiste en un robot con la capacidad para solucionar cubos Rubik au
 
 *SERVOCONTROLADOR POLOLU MINI DE 12 CANALES: Se encarga de controlar los servomotores.  
 
+*MODULO BLUETOOTH: Se empleara para intercambiar informacion entre el modulo bluetooth y la FPGA utilizando el protocolo de comunicación UART.
+
   
 **DESCRIPCION CAJAS FUNCIONALES (IN/OUT)** 
 
