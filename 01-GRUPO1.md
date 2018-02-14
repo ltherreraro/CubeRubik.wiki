@@ -21,9 +21,11 @@
 - La información llegaría a un computador y se ingresaría a el programa Cube explorer 5.13, el programa arrojará un algoritmo (archivo de texto) para resolver el cubo. Se enviaría esta información de regreso a nuestro sistema.
 
 - La información con los movimientos se guardaran en la memoria SD, es decir se almacenaría alrededor de 480 bits.
+
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/Memoria.PNG)
 
 - Finalmente esta información se pasaría a los servo motores que realizarían los movimientos correspondientes.
+
  
 ## Descripción de la caja Funcional  (in/out)
 
