@@ -10,6 +10,7 @@
 
 
 ## Descripción general del sistema: (tomado del documento de clase)
+# Descripción del protocolo SPI.
 
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
