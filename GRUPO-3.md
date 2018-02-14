@@ -8,22 +8,23 @@
 
 ### 3 SERGIO ANDRES LOZANO AVILA (sealozanoav@unel.edu.co)
 
-**DESCRIPCIÓN GENERAL DEL SISTEMA**
 
-El proyecto consiste en un robot con la capacidad para solucionar cubos rubik automaticamente, este robot emplea 4 pinzas, 8 servo motores sg90 controlado por PWM, engranajes, una camara OV2640DS de 2MP, un servocontrolador pololu mini de 12 canales, una memoria sd e inteligencia artificial, la cual se encargara de determinar los pasos necesarios para la solucion del cubo rubik.
+**DESCRIPCIÓN GENERAL DEL SISTEMA** 
 
-    **DESCRIPCION GENERAL DE LOS PERIFERICOS (Lo que hacen)**
-
-*CAMARA OV2640DS: La camara se encarga de la captura de imagen inicial de las 6 caras del cubo en su estado revuelto para el posterior analisis de la posicion de los colores.
-
-*MEMORIA SD: Esta memoria se empleara para el almacenamiento de las imagenes tomadas por la camara o para almacenar la informacion necesaria para la solucion del cubo rubik.
-
-*SERVOMOTORES sg90: Se encargan del movimiento de los brazos o pinzas del robot para el armado del cubo rubik.
-
-*SERVOCONTROLADOR POLOLU MINI DE 12 CANALES: Se encarga de controlar los servomotores.
+El proyecto consiste en un robot con la capacidad para solucionar cubos Rubik automáticamente, este robot emplea 4 pinzas, 8 servo motores sg90 controlado por PWM, engranajes, una cámara OV2640DS de 2MP, un servo controlador pololu mini de 12 canales, una memoria sd e inteligencia artificial, la cual se encargará de determinar los pasos necesarios para la solución del cubo Rubik. 
 
 
+**DESCRIPCION GENERAL DE LOS PERIFERICOS**  
 
-**DESCRIPCION CAJAS FUNCIONALES (IN/OUT)**
+*CAMARA OV2640DS: La cámara se encarga de la captura de imagen inicial de las 6 caras del cubo en su estado revuelto para el posterior análisis de la posición de los colores.   
+
+*MEMORIA SD: Esta memoria se empleará para el almacenamiento de las imágenes tomadas por la cámara o para almacenar la información necesaria para la solución del cubo Rubik.   
+
+*SERVOMOTORES sg90: Se encargan del movimiento de los brazos o pinzas del robot para el armado del cubo Rubik.   
+
+*SERVOCONTROLADOR POLOLU MINI DE 12 CANALES: Se encarga de controlar los servomotores.  
+
+  
+**DESCRIPCION CAJAS FUNCIONALES (IN/OUT)** 
   
  
