@@ -10,11 +10,13 @@
 
 **DESCRIPCIÓN GENERAL DEL SISTEMA**
 
-El proyecto consiste en un robot con la capacidad para solucionar cubos rubik automaticamente, este robot emplea 4 pinzas, 8 servo motores sg90 controlado por PWM, engranajes, una camara OV2640DS de 2MP, un servocontrolador pololu mini de 12 canales, una memoria sd e inteligencia artificial, mediante la cual se enfocara en la solucion de un cubo rubik.
+El proyecto consiste en un robot con la capacidad para solucionar cubos rubik automaticamente, este robot emplea 4 pinzas, 8 servo motores sg90 controlado por PWM, engranajes, una camara OV2640DS de 2MP, un servocontrolador pololu mini de 12 canales, una memoria sd e inteligencia artificial, la cual se encargara de determinar los pasos necesarios para la solucion del cubo rubik.
 
     **DESCRIPCION GENERAL DE LOS PERIFERICOS (Lo que hacen)**
 
-*CAMARA OV2640DS: La camara se encarga de la captura de imagen inicial de las 6 caras del cubo.
+*CAMARA OV2640DS: La camara se encarga de la captura de imagen inicial de las 6 caras del cubo en su estado revuelto para el posterior analisis de la posicion de los colores.
+
+*MEMORIA SD: Esta memoria se empleara para el almacenamiento de las imagenes tomadas por la camara o para almacenar la informacion necesaria para la solucion del cubo rubik.
 
 *SERVOMOTORES sg90: Se encargan del movimiento de los brazos o pinzas del robot para el armado del cubo rubik.
 
@@ -25,16 +27,3 @@ El proyecto consiste en un robot con la capacidad para solucionar cubos rubik au
 **DESCRIPCION CAJAS FUNCIONALES (IN/OUT)**
   
  
-
-
-   **REFERENCIAS**
-
-[1] 3D Model 12: 3D-Printable Rubik's Cube Solving Robot. http://www.otvinta.com/download12.html
-
-[2] Fully 3D-Printed Rubik's Cube Solving Robo. https://www.thingiverse.com/thing:2471044
-
-[3] OV2640DS Datasheet. http://www.uctronics.com/download/cam_module/OV2640DS.pdf
-
-[4] SG90 Datasheet. http://akizukidenshi.com/download/ds/towerpro/SG90.pdf
-
-
