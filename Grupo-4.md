@@ -5,7 +5,7 @@
 ## 3 Oscar Julian Umaña Benavides ojumanab@unal.edu.co
 
 ## Camara
-### OV3640
+### OV7670
 
 ## Servo
 ### MG996R
@@ -15,6 +15,12 @@ El PWM (pulse-width modulation) es la modulación del ancho de un pulso de una s
 En el caso del servo motor el PWM se usa para decirle al dispositivo la posición que en la que debe posicionarse. El angulo de la posicion esta dado por el porcentaje del pulso en alto(Duty Cycle), con respecto al periodo de la señal. Para el caso del servo MG996R, se maneja un periodo de 20ms.
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-13%20a%20la(s)%2010.14.04%20p.m..png)
+
+## Bluetooth
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Captura%20de%20pantalla%202018-02-13%20a%20la(s)%2011.33.44%20p.m..png)
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-13%20a%20la(s)%203.16.35%20p.m..png)
 
 ## Tarjeta SD
 
