@@ -16,7 +16,7 @@ El protocolo SPI es un protocolo de comunicaciones entre circuitos digitales, de
 
 ## Descripción de la caja Funcional  (in/out) SD
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/bloques.png)
-## Descripción de la caja Funcional  (in/out) Transceptor
+## Descripción de la caja Funcional  (in/out) WIFI
 ## Descripción de la caja Funcional  (in/out) Camara
 ## Descripción de la caja Funcional  (in/out) GPIO
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
