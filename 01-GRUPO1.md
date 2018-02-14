@@ -10,24 +10,21 @@
 ## Descripcion general del sistema:
 
 ## Funcion general del sistema:
-- Por medio de la camara OVD2640 se toman los 9 colores del cubo y sus posiciones.
+- Por medio de la camara OVD2640 se toman los 6 colores del cubo y sus respectivas posiciones.
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/cubeclean.gif)
 
 - Esta información se grabaría en una memoria SD.
 
-- La información se enviaría por medio de WIFI (MRF24WG0MA-MB) a un computador.
+- La información se enviará por medio de WIFI (MRF24WG0MA-MB) a un computador.
 
+- La información llegará a un computador y se ingresará a el programa Cube explorer 5.13, este programa arrojará un algoritmo (archivo de texto) para resolver el cubo. Se enviaría esta información de regreso a al sistema.
 
-
-
-- La información llegaría a un computador y se ingresaría a el programa Cube explorer 5.13, el programa arrojará un algoritmo (archivo de texto) para resolver el cubo. Se enviaría esta información de regreso a nuestro sistema.
-
-- La información con los movimientos se guardaran en la memoria SD, es decir se almacenaría alrededor de 480 bits.
+- La información con los movimientos se guardaran en la memoria SD, es decir se almacenará alrededor de 480 bits.
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/Memoria.PNG)
 
-- Finalmente esta información se pasaría a los servo motores que realizarían los movimientos correspondientes.
+- Finalmente esta información se enviara a los servo motores que realizarán los movimientos correspondientes.
 
 
  
