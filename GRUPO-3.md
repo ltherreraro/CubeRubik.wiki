@@ -25,3 +25,12 @@ El proyecto consiste en un robot con la capacidad para solucionar cubos rubik au
 **DESCRIPCION CAJAS FUNCIONALES (IN/OUT)**
   
  
+
+
+   **REFERENCIAS**
+[1] http://www.otvinta.com/download12.html
+[2] https://www.thingiverse.com/thing:2471044
+[3] http://www.uctronics.com/download/cam_module/OV2640DS.pdf
+[4] http://akizukidenshi.com/download/ds/towerpro/SG90.pdf
+
+
