@@ -9,7 +9,7 @@
 ### 3 Simeón Daniel Camilo Nuñez Silva scnunezs@unal.edu.co
 
 
-## Descripción general del sistema: (tomado del documento de clase)
+## Descripción general del sistema: (tomado del documento de clase).
 ###Descripción de una microSD.
 La comunicación de la micro SD se basa en la interfaz de 8 pines(reloj, línea de comandos/ Master Out Slave In (MOSI), líneas 4xData / Master In Slave Out (MISO) y 3xPower). El protocolo de comunicación que admite la tarjeta para la inicialización es el protocolo SPI (Serial Peripheral Interface). El funcionamiento del sistema se basa en 5 módulos diferentes: módulo de inicialización de tarjetas (CINM), módulo inactivo (IM), módulo de lectura de tarjetas (CRM), módulo de escritura de tarjetas (CWM) y módulo de decisión (DM). Junto a los módulos hay una CU (unidad de control) para supervisar y controlar las actividades de cada módulo.
 Una microSD responde a una serie de comandos de 48 bits, para un almacenamiento dado de a un solo bloque o multi-bloques, un solo bloque de almacenamiento posee un ancho de 512 bytes.
