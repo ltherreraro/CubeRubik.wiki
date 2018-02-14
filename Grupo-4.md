@@ -4,6 +4,13 @@
 ## 2 Raúl Morales rafmoralesri@unal.edu.co
 ## 3 Oscar Julian Umaña Benavides ojumanab@unal.edu.co
 
+## Especificaciones
+* Reconocimiento de color
+* Almacenamiento de estado de cubo rubik
+* Mecanismo de movimiento de cubo rubik
+* Comunicación inalámbrica a aplicación de solución del estado del cubo rubik
+* Solución de cubo de rubik
+
 ## Camara
 ### OV7670
 
