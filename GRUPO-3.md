@@ -28,9 +28,10 @@ El proyecto consiste en un robot con la capacidad para solucionar cubos rubik au
 
 
    **REFERENCIAS**
-[1] http://www.otvinta.com/download12.html
-[2] https://www.thingiverse.com/thing:2471044
-[3] http://www.uctronics.com/download/cam_module/OV2640DS.pdf
-[4] http://akizukidenshi.com/download/ds/towerpro/SG90.pdf
+
+[1] 3D Model 12: 3D-Printable Rubik's Cube Solving Robot. http://www.otvinta.com/download12.html
+[2] Fully 3D-Printed Rubik's Cube Solving Robo. https://www.thingiverse.com/thing:2471044
+[3] OV2640DS Datasheet. http://www.uctronics.com/download/cam_module/OV2640DS.pdf
+[4] SG90 Datasheet. http://akizukidenshi.com/download/ds/towerpro/SG90.pdf
 
 
