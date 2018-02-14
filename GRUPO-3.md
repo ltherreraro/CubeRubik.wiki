@@ -15,7 +15,9 @@ El proyecto consiste en un robot con la capacidad para solucionar cubos rubik au
     **DESCRIPCION GENERAL DE LOS PERIFERICOS (Lo que hacen)**
 
 *CAMARA OV2640DS: La camara se encarga de la captura de imagen inicial de las 6 caras del cubo.
+
 *SERVOMOTORES sg90: Se encargan del movimiento de los brazos o pinzas del robot para el armado del cubo rubik.
+
 *SERVOCONTROLADOR POLOLU MINI DE 12 CANALES: Se encarga de controlar los servomotores.
 
 
