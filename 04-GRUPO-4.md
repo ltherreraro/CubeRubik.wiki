@@ -22,9 +22,13 @@
 * Precio: COP 29,000
 * Enlace de compra: www.mactronica.com.co/camara-ov7670-52213866xJM
 
+#### Diagrama de Caja Negra
+
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-14%20a%20la(s)%2012.34.17%20a.m..png)
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-14%20a%20la(s)%2012.34.12%20a.m..png)
+#### Mapa de Memoria
+
+<img width="223" alt="screen shot 2018-02-14 at 10 37 06" src="https://user-images.githubusercontent.com/24497588/36213006-7f1b2d4c-1173-11e8-876f-2cddc3c20777.png">
 
 ## Módulo de Servomotores (PWM)
 
@@ -40,6 +44,8 @@ El PWM (pulse-width modulation) es la modulación del ancho de un pulso de una s
 
 En el caso del servo motor, el PWM se usa para indicar al dispositivo la posición que en la que debe establecerse. El ángulo de la posicion esta dado por el porcentaje del pulso en alto (Duty Cycle) con respecto al periodo de la señal. Para el caso del servo MG996R, se maneja un periodo de 20ms.
 
+#### Diagrama de Caja Negra
+
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-13%20a%20la(s)%2010.14.04%20p.m..png)
 
 ## Módulo de comunicación inalámbrica por Bluetooth
@@ -52,7 +58,11 @@ En el caso del servo motor, el PWM se usa para indicar al dispositivo la posici�
 * Precio: COP 15,000
 * Enlace de compra: https://articulo.mercadolibre.com.co/MCO-453222494-modulo-bluetooth-hc-06-arduino-_JM
 
+#### Diagrama de Caja Negra
+
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Captura%20de%20pantalla%202018-02-13%20a%20la(s)%2011.33.44%20p.m..png)
+
+#### Mapa de Memoria
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-13%20a%20la(s)%203.16.35%20p.m..png)
 
