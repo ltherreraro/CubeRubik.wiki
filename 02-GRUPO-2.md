@@ -49,7 +49,7 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 ## Arquitectura del periférico:
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/memoria.png)
 
 ## Diagrama de bloques del periférico:
 
