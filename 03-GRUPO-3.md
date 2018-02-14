@@ -54,9 +54,9 @@ _CAJA FUNCIONAL (IN/OUT) BT_
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/bluetooth%203.png)
 
-###GPIO
+### GPIO
 
  
-**PLAN DE TRABAJO**
+## PLAN DE TRABAJO
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/Plan%2520de%2520Trabajo.pdf.png)
