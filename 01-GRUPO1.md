@@ -20,6 +20,7 @@
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/6e50746f5b38384ad163eac232d13ab088407790/HW/01GRUPO1/03document/WIFI-mapa%20de%20memoria.JPG)
 
+![](https://github.com/ltherreraro/CubeRubik/commit/6e50746f5b38384ad163eac232d13ab088407790#diff-f73a8441c80ad8371a6b7289ecf3dd2d)
 
 - La información llegaría a un computador y se ingresaría a el programa Cube explorer 5.13, el programa arrojará un algoritmo (archivo de texto) para resolver el cubo. Se enviaría esta información de regreso a nuestro sistema.
 
