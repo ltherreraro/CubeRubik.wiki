@@ -29,9 +29,10 @@
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/specificationservo.png)
  
 
-Camara: Se escogió una camara OV2640
+Camara: Se escogió una camara OV2640 una camara de 2MP que provee una salida de 8 bits en 4 diferentes formatos y que se comunica a traves de puerto serial siendo una Serial Camera Control Bus (SCCB)
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/specificationcamera.png)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/Diagramadebloquescamara.png)
 
 ## Descripción de la caja Funcional  (in/out)
 
