@@ -30,7 +30,7 @@
 ## Descripción de la caja Funcional  (in/out)
 
 SERVOMOTOR AR-3606HB
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/servod.png)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/servo.png)
 
 CAMARA MOSFET OV2640
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/camara.png)
@@ -47,6 +47,15 @@ Micro SD
 WIFI: MRF24WG0MA/MB
 ##
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/WIFI-mapa%20memoria.JPG)
+
+Micro SD
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/mapamemoria.PNG)
+
+Servo Motores
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/memoriaServo.PNG)
+
 
 ## Cronograma De Trabajo
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/cronograma.JPG)
