@@ -9,9 +9,10 @@
 ### 3 Nombre1 nombre2 apelido1 apellido2 correo@electronico
 
 
-## Descripción general del sistema: (tomado del documento de clase)
+## Descripción general del sistema:
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/cubeclean.gif)
+
 
 ## Descripción de la caja Funcional  (in/out)
 
