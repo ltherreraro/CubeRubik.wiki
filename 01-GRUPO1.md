@@ -34,12 +34,7 @@
 ## Descripción de la caja Funcional  (in/out)
 
 
-## Descripción funcional:
+## Mapa de memoria:
 
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
-## Descripción Estructural:
-
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-
-## Mapa de memoria
