@@ -6,7 +6,7 @@
 
 ### 2 Daniel Antonio Clavijo Sierra daclavijos@unal.edu.co
 
-### 3 Nombre1 nombre2 apelido1 apellido2 correo@electronico
+### 3 Nombre1 nombre2 apelido1 apellido2 dabarreiroh@unal.edu.co
 ## Descripcion general del sistema:
 
 ## Funcion general del sistema:
