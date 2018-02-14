@@ -64,7 +64,7 @@ En el caso del servo motor, el PWM se usa para indicar al dispositivo la posici√
 
 #### Mapa de Memoria
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-13%20a%20la(s)%203.16.35%20p.m..png)
+<img width="225" alt="screen shot 2018-02-14 at 10 35 45" src="https://user-images.githubusercontent.com/24497588/36213092-c96d3818-1173-11e8-8768-28a92ffa6458.png">
 
 ## Tarjeta SD(PSI)
 
