@@ -28,7 +28,7 @@ El protocolo UART es un protocolo Half-duplex serial, este protocolo es asíncro
 ## Descripción de la caja Funcional  (in/out) SD
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/bloques.png)
 ## Descripción de la caja Funcional  (in/out) Bluetooth
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/bloques2.png)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/bloques-2.png)
 ## Descripción de la caja Funcional  (in/out) Camara
 ## Descripción de la caja Funcional  (in/out) GPIO
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
