@@ -18,8 +18,7 @@ El proyecto consiste en un robot con la capacidad para solucionar cubos Rubik au
 
 *CAMARA OV2640DS: La cámara se encarga de la captura de imagen inicial de las 6 caras del cubo en su estado revuelto para el posterior análisis de la posición de los colores.   
 
-*MEMORIA SD: Esta memoria se empleará para el almacenamiento y lectura de las imágenes tomadas por la cámara o para almacenar y leer la información necesaria para la solución del cubo Rubik; para establecer esta comunicacion emplea protocolo SPI.  
-
+*MEMORIA SD: Esta memoria se empleará para el almacenamiento de las imágenes tomadas por la cámara o para almacenar la información necesaria para la solución del cubo Rubik, emplea protocolo SPI   
 
 *SERVOMOTORES sg90: Se encargan del movimiento de los brazos o pinzas del robot para el armado del cubo Rubik.   
 
@@ -47,6 +46,15 @@ MEMORIA MICRO SD
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/sd.png)
   
 
+
+
+MODULO BT
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/bluetooth%201.png)
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/bluetooth%202.png)
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/bluetooth%203.png)
  
 **PLAN DE TRABAJO**
 
