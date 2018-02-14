@@ -9,12 +9,15 @@
 ### 3 SERGIO ANDRES LOZANO AVILA (sealozanoav@unel.edu.co)
 
 
+
 **DESCRIPCIÓN GENERAL DEL SISTEMA** 
+
 
 El proyecto consiste en un robot con la capacidad para solucionar cubos Rubik automáticamente, este robot emplea 4 pinzas, 8 servo motores sg90 controlado por PWM, engranajes, una cámara OV2640DS de 2MP, un servo controlador pololu mini de 12 canales, una memoria sd e inteligencia artificial, la cual se encargará de determinar los pasos necesarios para la solución del cubo Rubik. 
 
 
 **DESCRIPCION GENERAL DE LOS PERIFERICOS**  
+
 
 *CAMARA OV2640DS: La cámara se encarga de la captura de imagen inicial de las 6 caras del cubo en su estado revuelto para el posterior análisis de la posición de los colores.   
 
