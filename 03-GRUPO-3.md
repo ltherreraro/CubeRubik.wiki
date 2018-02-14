@@ -1,4 +1,4 @@
-# CUBO
+# RUBIK'S CUBE SOLVING ROBOT
 
 ## Integrantes del equipo de trabajo:
 
