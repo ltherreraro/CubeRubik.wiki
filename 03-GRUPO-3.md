@@ -60,6 +60,9 @@ _CAJA FUNCIONAL (IN/OUT) BT_
 
 ### GPIO
 
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/gpio.png)
+
+
  
 ## PLAN DE TRABAJO
 
