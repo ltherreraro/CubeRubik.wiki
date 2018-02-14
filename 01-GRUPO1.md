@@ -36,9 +36,12 @@ CAMARA MOSFET OV2640
 
 
 WIFI: MRF24WG0MA/MB
-##
+
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/WIFI-diagrama%20bloques.JPG)
 
+Micro SD
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/Bloqmemory.png)
 ## Mapa de memoria:
 WIFI: MRF24WG0MA/MB
 ##
