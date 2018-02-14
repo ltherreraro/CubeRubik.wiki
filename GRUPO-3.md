@@ -10,7 +10,7 @@
 
 **DESCRIPCIÓN GENERAL DEL SISTEMA**
 
-El proyecto consiste en un robot con la capacidad para solucionar cubos rubik automaticamente, este robot emplea pinzas, servo motores sg90 digital controlado por PWM, engranajes, camara OV2640DS de 2MP, servocontrolador pololu mini de 12 canales, memoria sd e inteligencia artificial, mediante la cual se enfocara en la solucion de un cubo rubik.
+El proyecto consiste en un robot con la capacidad para solucionar cubos rubik automaticamente, este robot emplea 4 pinzas, 8 servo motores sg90 controlado por PWM, engranajes, una camara OV2640DS de 2MP, un servocontrolador pololu mini de 12 canales, una memoria sd e inteligencia artificial, mediante la cual se enfocara en la solucion de un cubo rubik.
 
     **DESCRIPCION GENERAL DE LOS PERIFERICOS (Lo que hacen)**
 
