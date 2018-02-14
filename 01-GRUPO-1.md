@@ -28,6 +28,11 @@
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/specificationservo.png)
  
+
+Camara: Se escogió una camara OV2640
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/specificationcamera.png)
+
 ## Descripción de la caja Funcional  (in/out)
 
 SERVOMOTOR AR-3606HB
