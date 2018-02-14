@@ -48,8 +48,9 @@ MEMORIA MICRO SD
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/sd.png)
   
+CAMARA OV2640SD
 
-
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/camara.png)
 
 MODULO BT
 
