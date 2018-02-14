@@ -37,9 +37,13 @@ El protocolo SPI se compone de un bus de cuatro lineas las cuales son:
 
 La linea de reloj CLK es generada por el dispositivo maestro para sincronizar el intercambio de datos. La linea marcada como MOSI es la linea por medio de la cual el dipositivo maestro le envia datos al esclavo. La linea marcada como MISO permite el envio de datos desde el esclavo hacia el maestro. CS suspende o permite la comunicación entre el Maestro y el Esclavo.  
 
-### SERVOMOTORES sg90
+### SERVOMOTORES MG90S
 
  Se encargan del movimiento de los brazos o pinzas del robot para el armado del cubo Rubik.   
+
+Son controlados mediante PWM (Pulse Width Modulation), como se muestra a continuación
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/pwm.png)
 
 ### MODULO BLUETOOTH
  Se empleara para intercambiar información entre el modulo bluetooth y la FPGA utilizando el protocolo de comunicación UART (Universal Asynchronous Receiver-Transmitter, en español: Transmisor-Receptor Asíncrono Universal, se encarga de controlar los puertos y dispositivos serie)
