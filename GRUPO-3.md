@@ -32,8 +32,11 @@ PROTOCOLO SPI
 El protocolo SPI se compone de un bus de cuatro lineas las cuales son:
 
 -Reloj (CLK).
+
 -Master-Out, Slave-In (MOSI).
+
 -Master-In, Slave-Out (MISO).
+
 -Chip Select (CS).
 
 La linea de reloj CLK es generada por el dispositivo maestro para sincronizar el intercambio de datos. La linea marcada como MOSI es la linea por medio de la cual el dipositivo maestro le envia datos al esclavo. La linea marcada como MISO permite el envio de datos desde el esclavo hacia el maestro. CS suspende o permite la comunicación entre el Maestro y el Esclavo.
