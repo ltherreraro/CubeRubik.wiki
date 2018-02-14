@@ -25,6 +25,8 @@
 
 ## Descripción de perifericos del sistema
 #Servomotor: Se escogió un servomotor AR-3606HB por ser un motor de rapida (71RPM) y continua rotación (360°) que además posee una fuerza considerable para este tipo de aplicaciones (0.66 N-m).
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/specificationservo.png)
  
 ## Descripción de la caja Funcional  (in/out)
 
