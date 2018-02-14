@@ -28,3 +28,5 @@ El proyecto consiste en un robot con la capacidad para solucionar cubos Rubik au
 **DESCRIPCION CAJAS FUNCIONALES (IN/OUT)** 
   
  
+**PLAN DE TRABAJO**
+
