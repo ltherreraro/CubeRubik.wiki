@@ -28,9 +28,11 @@
 
  
 ## Descripción de la caja Funcional  (in/out)
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/servomotor.png)SERVOMOTOR AR-3606HB
 
-CAMARA MOSFET OV2640
+SERVOMOTOR AR-3606HB/MB
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/servomotor.png)
+
+CAMARA MOSFET OV2640/MB
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/image.png)
 
 
