@@ -26,10 +26,10 @@ El modulo BlueTooth HC-06 utiliza el protocolo UART RS 232 serial. Permite una v
 El protocolo UART es un protocolo Half-duplex serial, este protocolo es asíncrono, el esclavo y el maestro no tienen la misma frecuencia de reloj, la tasa de bits enviada se mide en baudios, cantidad que debe ser la misma en esclavo y maestro.
 
 ## Componentes
-SD versión 2.0 no HC.
-Bluetooth HC06.
-Puente H L298N.
-Camara OV7670.
+### SD versión 2.0 no HC.
+### Bluetooth HC06.
+### Puente H L298N.
+### Camara OV7670.
 
 ## Descripción de la caja Funcional  (in/out) SD
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/bloques.png)
