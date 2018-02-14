@@ -35,24 +35,8 @@ El protocolo UART es un protocolo Half-duplex serial, este protocolo es asíncro
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/IMG_20180214_083725.jpg)
 
 
-## Descripción funcional:
-
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-
-## Descripción Estructural:
-
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-
-## Diagrama de Estados:
-
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-
 ## Arquitectura del periférico:
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/memoria.png)
-
-## Diagrama de bloques del periférico:
-
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/memoria2.png)
 
 ## referencias:
