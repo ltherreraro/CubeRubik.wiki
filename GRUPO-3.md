@@ -10,6 +10,8 @@
 
 **DESCRIPCIÓN GENERAL DEL SISTEMA**
 
+El proyecto consiste en
+
     **DESCRIPCION GENERAL DE LOS PERIFERICOS (Lo que hacen)**
 
 
