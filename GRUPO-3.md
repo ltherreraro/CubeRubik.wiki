@@ -29,6 +29,8 @@ El proyecto consiste en un robot con la capacidad para solucionar cubos Rubik au
 
 *MODULO BLUETOOTH: Se empleara para intercambiar informacion entre el modulo bluetooth y la FPGA utilizando el protocolo de comunicación UART.
 
+*UART: Son las siglas en inglés de Universal Asynchronous Receiver-Transmitter, en español: Transmisor-Receptor Asíncrono Universal, se encarga de controlar los puertos y dispositivos serie.
+
   
 **DESCRIPCION CAJAS FUNCIONALES (IN/OUT)** 
 
@@ -61,6 +63,10 @@ MODULO BT
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/bluetooth%202.png)
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/bluetooth%203.png)
+
+UART
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/UART.png)
  
 **PLAN DE TRABAJO**
 
