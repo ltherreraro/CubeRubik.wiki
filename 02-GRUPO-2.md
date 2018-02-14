@@ -10,10 +10,12 @@
 
 
 ## Descripción general del sistema: (tomado del documento de clase).
+
 ###Descripción de una microSD.
 La comunicación de la micro SD se basa en la interfaz de 8 pines(reloj, línea de comandos/ Master Out Slave In (MOSI), líneas 4xData / Master In Slave Out (MISO) y 3xPower). El protocolo de comunicación que admite la tarjeta para la inicialización es el protocolo SPI (Serial Peripheral Interface). El funcionamiento del sistema se basa en 5 módulos diferentes: módulo de inicialización de tarjetas (CINM), módulo inactivo (IM), módulo de lectura de tarjetas (CRM), módulo de escritura de tarjetas (CWM) y módulo de decisión (DM). Junto a los módulos hay una CU (unidad de control) para supervisar y controlar las actividades de cada módulo.
 Una microSD responde a una serie de comandos de 48 bits, para un almacenamiento dado de a un solo bloque o multi-bloques, un solo bloque de almacenamiento posee un ancho de 512 bytes.
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/datos.png)
+
 ###Descripción del protocolo SPI.
 El protocolo SPI es un protocolo de comunicaciones entre circuitos digitales, de tipo síncrono, full-dúplex. Este protocolo cuenta con 4 conexiones, una señal de reloj generada por el maestro sclk, una conexión maestro hacia esclavo, master-out-slave-in MOSI, una conexión desde el esclavo hacia el maestro master-in-slave-out MISO, y un chip select CS que permite seleccionar diferentes dispositivos bajo el mismo protocolo.
 El envió de datos empieza enviando el bit más significativo y en la recepción de datos el primer bit enviado es el menos significativo.
