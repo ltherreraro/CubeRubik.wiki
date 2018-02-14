@@ -7,6 +7,10 @@
 ## Camara
 ### OV7670
 
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-14%20a%20la(s)%2012.34.17%20a.m..png)
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-14%20a%20la(s)%2012.34.12%20a.m..png)
+
 ## Servo
 ### MG996R
 
