@@ -41,6 +41,6 @@ En el caso del servo motor el PWM se usa para decirle al dispositivo la posició
 
 ## Plan de trabajo
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-14%20a%20la(s)%201.15.53%20a.m..png)
+<img width="388" alt="screen shot 2018-02-14 at 09 55 03" src="https://user-images.githubusercontent.com/24497588/36210762-48fe1b44-116d-11e8-9d69-b52aefed66e6.png">
 
 referencias:
