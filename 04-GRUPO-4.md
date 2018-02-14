@@ -66,6 +66,8 @@ En el caso del servo motor, el PWM se usa para indicar al dispositivo la posiciÃ
 * Precio (unidad): COP 31,900
 * Enlace de compra: https://articulo.mercadolibre.com.co/MCO-455873213-memoria-micro-sd-adaptador-sandisk-16gb-class-10-80-mbps-_JM
 
+#### Diagrama de Caja Negra
+
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-14%20a%20la(s)%2012.02.32%20a.m..png)
 
 #### Mapa de Memoria
@@ -77,4 +79,3 @@ En el caso del servo motor, el PWM se usa para indicar al dispositivo la posiciÃ
 <img width="388" alt="screen shot 2018-02-14 at 09 55 03" src="https://user-images.githubusercontent.com/24497588/36210762-48fe1b44-116d-11e8-9d69-b52aefed66e6.png">
 
 ##Â Referencias:
-*
