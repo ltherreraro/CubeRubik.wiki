@@ -10,6 +10,12 @@
 ## Servo
 ### MG996R
 
+El PWM (pulse-width modulation) es la modulación del ancho de un pulso de una señal. Esto se emplea para el envio de información o para el control de la energía que se envía a un sistema.
+
+En el caso del servo motor el PWM se usa para decirle al dispositivo la posición que en la que debe posicionarse. El angulo de la posicion esta dado por el porcentaje del pulso en alto(Duty Cycle), con respecto al periodo de la señal. Para el caso del servo MG996R, se maneja un periodo de 20ms.
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-13%20a%20la(s)%2010.14.04%20p.m..png)
+
 ## Tarjeta SD
 
 referencias:
