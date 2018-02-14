@@ -10,9 +10,9 @@
 
 
 ## Descripción general del sistema: (tomado del documento de clase)
-# Descripción del protocolo SPI.
+### Descripción del protocolo SPI.
+El protocolo SPI es un protocolo de comunicaciones entre circuitos digitales, de tipo síncrono, full-dúplex. Este protocolo cuenta con 4 conexiones, una señal de reloj generada por el maestro sclk, una conexión maestro hacia esclavo, master-out-slave-in MOSI, una conexión desde el esclavo hacia el maestro master-in-slave-out MISO, y un chip select CS que permite seleccionar diferentes dispositivos bajo el mismo protocolo.
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 ## Descripción de la caja Funcional  (in/out) SD
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/bloques.png)
