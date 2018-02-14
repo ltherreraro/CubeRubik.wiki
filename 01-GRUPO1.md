@@ -10,7 +10,7 @@
 
 
 ## Descripción general del sistema:
-
+- Por medio de la camara OVD2640 se toman los 9 colores del cubo y sus posiciones
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/cubeclean.gif)
 
 
