@@ -56,9 +56,9 @@ Micro SD
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/Bloqmemory.png)
 ## Mapa de memoria:
 
+Camara
 
-
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/image.png)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/image1.png)
 
 
 
