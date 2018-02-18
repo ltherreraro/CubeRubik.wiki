@@ -82,11 +82,11 @@ En el caso del servo motor, el PWM se usa para indicar al dispositivo la posici√
 
 #### Diagrama de Caja Negra
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-14%20a%20la(s)%2012.02.32%20a.m..png)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-17%20a%20la(s)%2010.16.00%20p.m..png)
 
 #### Mapa de Memoria
 
-<img width="225" alt="screen shot 2018-02-14 at 10 34 39" src="https://user-images.githubusercontent.com/24497588/36212864-1628a666-1173-11e8-86b5-c521b2043811.png">
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-17%20a%20la(s)%2010.16.04%20p.m..png)
 
 ## Plan de trabajo
 
