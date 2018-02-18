@@ -24,7 +24,7 @@
 
 #### Diagrama de Caja Negra
 
-<img width="566" alt="screen shot 2018-02-14 at 11 25 53" src="https://user-images.githubusercontent.com/24497588/36215343-db3785e8-1179-11e8-989f-46d800bbf125.png">
+![uart bb rev1](https://user-images.githubusercontent.com/24497588/36355493-14328448-14b2-11e8-9052-7f08852c1674.png)
 
 #### Mapa de Memoria
 
@@ -64,7 +64,7 @@ En el caso del servo motor, el PWM se usa para indicar al dispositivo la posici√
 
 #### Diagrama de Caja Negra
 
-<img width="566" alt="screen shot 2018-02-14 at 11 25 53" src="https://user-images.githubusercontent.com/24497588/36215343-db3785e8-1179-11e8-989f-46d800bbf125.png">
+![uart bb rev1](https://user-images.githubusercontent.com/24497588/36355493-14328448-14b2-11e8-9052-7f08852c1674.png)
 
 #### Mapa de Memoria
 
