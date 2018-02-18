@@ -121,9 +121,11 @@ En el caso del servo motor, el PWM se usa para indicar al dispositivo la posici�
 * Precio (unidad): COP 31,900
 * Enlace de compra: https://articulo.mercadolibre.com.co/MCO-455873213-memoria-micro-sd-adaptador-sandisk-16gb-class-10-80-mbps-_JM
 
+El protocolo SPI (Serial Peripheral Interface) es un estándar de comunicaciones, usado principalmente para la transferencia de información entre circuitos integrados en equipos electrónicos. Este protocolo es un estándar para controlar casi cualquier dispositivo electrónico digital que acepte comunicación sincrónica.
+
 #### Diagrama de Caja Negra
 
-<img width="604" alt="external memory bb diagram" src="https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/External%20Memory/Captura%20de%20pantalla%202018-02-17%20a%20la(s)%2010.16.00%20p.m..png">
+![spi](https://user-images.githubusercontent.com/24497588/36358379-8ec4442a-14db-11e8-8161-4b1a95441e2c.png)
 
 #### Mapa de Memoria
 
