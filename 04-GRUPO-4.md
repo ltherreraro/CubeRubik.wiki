@@ -116,11 +116,11 @@ En el caso del servo motor, el PWM se usa para indicar al dispositivo la posici√
 
 #### Diagrama de Caja Negra
 
-<img width="604" alt="external memory bb diagram" src="https://user-images.githubusercontent.com/24497588/36355386-74ae41a6-14b0-11e8-9da7-3256ca8fdc96.png">
+<img width="604" alt="external memory bb diagram" src="https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/External%20Memory/Captura%20de%20pantalla%202018-02-17%20a%20la(s)%2010.16.00%20p.m..png">
 
 #### Mapa de Memoria
 
-<img width="225" alt="microsd memory map" src="https://user-images.githubusercontent.com/24497588/36355397-8beabb24-14b0-11e8-9ee3-c1df422d7af2.png">
+<img width="225" alt="microsd memory map" src="https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/External%20Memory/Captura%20de%20pantalla%202018-02-17%20a%20la(s)%2010.16.04%20p.m..png">
 
 ## Plan de trabajo
 
