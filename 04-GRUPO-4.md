@@ -69,6 +69,13 @@ En el caso del servo motor, el PWM se usa para indicar al dispositivo la posici√
 <img width="559" alt="duty cicle wave form" src="https://user-images.githubusercontent.com/24497588/36355309-3b3593e4-14af-11e8-9017-53658528d377.png">
 
 #### Diagrama de Caja Negra
+
+* #### PWM
+
+![pwm](https://user-images.githubusercontent.com/24497588/36358032-4d5ced94-14d5-11e8-8527-2f1dcd10c9ad.png)
+
+* #### GPIO
+
 <img width="523" alt="gpio bb diagram" src="https://user-images.githubusercontent.com/24497588/36355333-8bf055c6-14af-11e8-984e-75421aa79ba2.png">
 
 #### Mapa de Memoria
