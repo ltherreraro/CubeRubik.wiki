@@ -50,7 +50,7 @@
 
 #### Mapa de Memoria
 
-<img width="223" alt="screen shot 2018-02-14 at 10 37 06" src="https://user-images.githubusercontent.com/24497588/36213006-7f1b2d4c-1173-11e8-876f-2cddc3c20777.png">
+<img width="223" alt="screen shot 2018-02-14 at 10 37 06" src="https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/Camera/Captura%20de%20pantalla%202018-02-18%20a%20la(s)%202.26.16%20p.m..png">
 
 ## Módulo de Servomotores (PWM)
 
@@ -102,7 +102,7 @@ En el caso del servo motor, el PWM se usa para indicar al dispositivo la posici�
 
 #### Mapa de Memoria
 
-<img width="225" alt="screen shot 2018-02-14 at 10 35 45" src="https://user-images.githubusercontent.com/24497588/36213092-c96d3818-1173-11e8-8768-28a92ffa6458.png">
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/Camera/Captura%20de%20pantalla%202018-02-18%20a%20la(s)%202.26.16%20p.m..png)
 
 ## Módulo de Memoria Externa: Tarjeta microSD (SPI)
 
