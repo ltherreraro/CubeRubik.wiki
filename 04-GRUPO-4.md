@@ -44,9 +44,13 @@ El PWM (pulse-width modulation) es la modulación del ancho de un pulso de una s
 
 En el caso del servo motor, el PWM se usa para indicar al dispositivo la posición que en la que debe establecerse. El ángulo de la posicion esta dado por el porcentaje del pulso en alto (Duty Cycle) con respecto al periodo de la señal. Para el caso del servo MG996R, se maneja un periodo de 20ms.
 
-#### Diagrama de Caja Negra
-
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-13%20a%20la(s)%2010.14.04%20p.m..png)
+
+#### Diagrama de Caja Negra
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-17%20a%20la(s)%209.16.50%20p.m..png)
+
+#### Mapa de Memoria
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/03document/Captura%20de%20pantalla%202018-02-17%20a%20la(s)%209.16.54%20p.m..png)
 
 ## Módulo de comunicación inalámbrica por Bluetooth
 
