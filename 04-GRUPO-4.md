@@ -14,7 +14,7 @@
 
 ## Módulo de Cámara
 
-CubeRubik/HW/04GRUPO4/Documentation/Camera/LSY201 Picture.jpg
+https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/Camera/LSY201%20Picture.jpg?raw=true
 
 * Referencia propuesta: LinkSprite LS-Y201 Serial Port Camera Module
 * Protocolo de comunicación: UART
