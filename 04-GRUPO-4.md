@@ -22,11 +22,11 @@
 * Precio: COP 120,000
 * Enlace de compra: https://www.amazon.com/gp/product/B016PZIP3C
 
-#### Diagrama de Caja Negra
+#### UART
+
+* #### Diagrama de Caja Negra
 
 ![uart bb rev1](https://user-images.githubusercontent.com/24497588/36355493-14328448-14b2-11e8-9052-7f08852c1674.png)
-
-#### UART
 
 * #### Descripción Funcional
 
