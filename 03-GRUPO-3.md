@@ -17,7 +17,7 @@ El proyecto consiste en un robot con la capacidad para solucionar cubos Rubik au
 
 _CAJA FUNCIONAL (IN/OUT) camara_
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/camara.png)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/01datasheet/CAJA%20NEGRA%20MICRO%20SD.png)
 
 ### MEMORIA SD
  Esta memoria se empleará para el almacenamiento de las imágenes tomadas por la cámara o para almacenar la información necesaria para la solución del cubo Rubik, emplea protocolo SCCB (serial camera control bus). 
