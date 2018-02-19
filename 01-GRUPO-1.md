@@ -45,7 +45,7 @@ SERVOMOTOR AR-3606HB
 
 CAMARA MOSFET OV2640
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/CAMERAOV2640.png)
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/CAMERA2.png)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/CAMERA20.png)
 
 
 WIFI: MRF24WG0MA/MB
