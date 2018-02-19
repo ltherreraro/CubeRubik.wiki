@@ -65,6 +65,18 @@ _CAJA FUNCIONAL (IN/OUT) BT_
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/gpio.png)
 
 
+## MAPAS DE MEMORIA
+
+A continuación se presentarán los mapas de memoria para los periféricos mostrados previamente:
+
+Memoria SD
+
+
+Bluetooth
+
+
+Servomotores
+
  
 ## PLAN DE TRABAJO
 
