@@ -48,6 +48,6 @@ El protocolo UART es un protocolo duplex serial, este protocolo es asíncrono, e
 
 ## Arquitectura del periférico:
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/memoria2.png)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/mem.png)
 
 ## referencias:
