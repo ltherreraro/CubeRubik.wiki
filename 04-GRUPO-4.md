@@ -26,15 +26,21 @@
 
 ![uart bb rev1](https://user-images.githubusercontent.com/24497588/36355493-14328448-14b2-11e8-9052-7f08852c1674.png)
 
-#### Descripción Funcional
+#### UART
 
-* #### UART
+* #### Descripción Funcional
 
 ![tx flow](https://user-images.githubusercontent.com/24497588/36355572-2ec609aa-14b3-11e8-9d65-a4eca2a05919.png)
 
 ![rx flow](https://user-images.githubusercontent.com/24497588/36355573-36d75220-14b3-11e8-97a7-9ded3299ca49.png)
 
-* #### LSY-201 JPEG Camera Module
+* #### Descripción Estructural
+
+![rx structural](https://user-images.githubusercontent.com/24497588/36355589-7d342ca2-14b3-11e8-9924-e701ccb19739.png)
+
+![tx structural](https://user-images.githubusercontent.com/24497588/36355590-7e09aa76-14b3-11e8-86a3-72c4ea375a7a.png)
+
+#### LSY-201 JPEG Camera Module
 
 ![lsy-201 initialisation](https://user-images.githubusercontent.com/24497588/36355575-3aa82730-14b3-11e8-93bf-a688afc41a3a.png)
 
@@ -42,13 +48,7 @@
 
 <img width="516" alt="communication protocol" src="https://user-images.githubusercontent.com/24497588/36355577-412dd370-14b3-11e8-97fb-d3131a82b9e5.png">
 
-#### Descripción Estructural
-
-![rx structural](https://user-images.githubusercontent.com/24497588/36355589-7d342ca2-14b3-11e8-9924-e701ccb19739.png)
-
-![tx structural](https://user-images.githubusercontent.com/24497588/36355590-7e09aa76-14b3-11e8-86a3-72c4ea375a7a.png)
-
-#### Mapa de Memoria
+* #### Mapa de Memoria
 
 <img width="223" alt="screen shot 2018-02-14 at 10 37 06" src="https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/Camera/Captura%20de%20pantalla%202018-02-18%20a%20la(s)%202.26.16%20p.m..png">
 
