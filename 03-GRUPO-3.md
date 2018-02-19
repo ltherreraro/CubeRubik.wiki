@@ -71,10 +71,11 @@ A continuación se presentarán los mapas de memoria para los periféricos mostr
 
 Memoria SD
 
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/mapa%20sd.png)
 
 Bluetooth
 
-
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/mapa%20bt.png)
 Servomotores
 
  
