@@ -35,9 +35,9 @@ El protocolo UART es un protocolo duplex serial, este protocolo es asíncrono, e
 ### Camara OV7670.
 
 ## Descripción de la caja Funcional  (in/out) SD
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/bloquesd.png)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/bloquespi.png)
 ## Descripción de la caja Funcional  (in/out) Bluetooth
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/bloques-2.png)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/bloquesuart.png)
 ## Descripción de la caja Funcional  (in/out) Camara
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/bloques_OV7670.png)
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/bloques_LS-Y201.png)
@@ -48,6 +48,6 @@ El protocolo UART es un protocolo duplex serial, este protocolo es asíncrono, e
 
 ## Arquitectura del periférico:
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/mem.png)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/mapa.png)
 
 ## referencias:
