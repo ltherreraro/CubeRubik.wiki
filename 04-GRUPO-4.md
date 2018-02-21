@@ -99,7 +99,7 @@ Un GPIO es un pin genérico en un chip, cuyo comportamiento es controlable por e
 
 * #### Mapa de Memoria
 
-<img width="468" alt="gpio memory map" src="https://user-images.githubusercontent.com/24497588/36459934-1e253f30-1684-11e8-957f-e56f4b7ad5fe.png">
+<img width="471" alt="gpio memory map" src="https://user-images.githubusercontent.com/24497588/36460471-86256cb6-1686-11e8-822c-3262ed8e0b9c.png">
 
 ## Módulo de comunicación inalámbrica por Bluetooth
 
@@ -111,25 +111,33 @@ Un GPIO es un pin genérico en un chip, cuyo comportamiento es controlable por e
 * Precio: COP 15,000
 * Enlace de compra: https://articulo.mercadolibre.com.co/MCO-453222494-modulo-bluetooth-hc-06-arduino-_JM
 
-#### Diagrama de Caja Negra
+* #### Diagrama de Caja Negra
 
 ![uart bb rev1](https://user-images.githubusercontent.com/24497588/36355493-14328448-14b2-11e8-9052-7f08852c1674.png)
 
-#### Descripción Funcional
+* #### Descripción Funcional
+
+_UART Tx:_
 
 ![tx flow](https://user-images.githubusercontent.com/24497588/36355572-2ec609aa-14b3-11e8-9d65-a4eca2a05919.png)
 
+_UART Rx:_
+
 ![rx flow](https://user-images.githubusercontent.com/24497588/36355573-36d75220-14b3-11e8-97a7-9ded3299ca49.png)
 
-#### Descripción Estructural
+* #### Descripción Estructural
 
-![rx structural](https://user-images.githubusercontent.com/24497588/36355589-7d342ca2-14b3-11e8-9924-e701ccb19739.png)
+_UART Tx:_
 
 ![tx structural](https://user-images.githubusercontent.com/24497588/36355590-7e09aa76-14b3-11e8-86a3-72c4ea375a7a.png)
 
+_UART Rx:_
+
+![rx structural](https://user-images.githubusercontent.com/24497588/36355589-7d342ca2-14b3-11e8-9924-e701ccb19739.png)
+
 #### Mapa de Memoria
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/Camera/Captura%20de%20pantalla%202018-02-18%20a%20la(s)%202.26.16%20p.m..png)
+<img width="469" alt="uart memory map" src="https://user-images.githubusercontent.com/24497588/36460470-84bf567a-1686-11e8-8673-ab715d459e97.png">
 
 ## Módulo de Memoria Externa: Tarjeta microSD (SPI)
 
