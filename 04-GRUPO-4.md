@@ -26,8 +26,6 @@
 
 ![uart bb rev1](https://user-images.githubusercontent.com/24497588/36355493-14328448-14b2-11e8-9052-7f08852c1674.png)
 
-------------------------------------------------------------------------------------------------------------------
-
 * #### Descripción Funcional
 
 _UART Tx:_
@@ -37,8 +35,6 @@ _UART Tx:_
 _UART Rx:_
 
 ![rx flow](https://user-images.githubusercontent.com/24497588/36355573-36d75220-14b3-11e8-97a7-9ded3299ca49.png)
-
-------------------------------------------------------------------------------------------------------------------
 
 * #### Descripción Estructural
 
@@ -50,14 +46,10 @@ _UART Rx:_
 
 ![rx structural](https://user-images.githubusercontent.com/24497588/36355589-7d342ca2-14b3-11e8-9924-e701ccb19739.png)
 
-------------------------------------------------------------------------------------------------------------------
-
 ### LSY-201 JPEG Camera Module
 
 * #### Diagrama de Caja Negra
 ![ls-y201 black box](https://user-images.githubusercontent.com/24497588/36459493-f6fd54ee-1681-11e8-8716-6e743a2c79df.jpg)
-
-------------------------------------------------------------------------------------------------------------------
 
 * #### Descripción Funcional
 
@@ -73,7 +65,6 @@ _Communication Protocol:_
 
 ![communication protocol](https://user-images.githubusercontent.com/24497588/36459078-24f3e8ce-1680-11e8-9ab2-d2290c35b15f.png)
 
-------------------------------------------------------------------------------------------------------------------
 * #### Mapa de Memoria
 
 <img width="468" alt="lsy-201 uart memory map" src="https://user-images.githubusercontent.com/24497588/36459617-748c40dc-1682-11e8-9f60-ba5594217568.png">
@@ -110,8 +101,9 @@ Un GPIO es un pin genérico en un chip, cuyo comportamiento es controlable por e
 
 <img width="523" alt="gpio bb diagram" src="https://user-images.githubusercontent.com/24497588/36355333-8bf055c6-14af-11e8-984e-75421aa79ba2.png">
 
-#### Mapa de Memoria
-<img width="398" alt="gpio memory map" src="https://user-images.githubusercontent.com/24497588/36355409-c2a7a2ee-14b0-11e8-8b8d-f3f65291e9b3.png">
+* #### Mapa de Memoria
+
+<img width="468" alt="gpio memory map" src="https://user-images.githubusercontent.com/24497588/36459934-1e253f30-1684-11e8-957f-e56f4b7ad5fe.png">
 
 ## Módulo de comunicación inalámbrica por Bluetooth
 
