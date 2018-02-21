@@ -19,25 +19,46 @@
 * Datasheet: https://www.sparkfun.com/datasheets/Sensors/Imaging/1274419957.pdf 
 * Precio: COP 120,000
 * Enlace de compra: https://www.amazon.com/gp/product/B016PZIP3C
-__________________________________________________________________________________________________________________
+
 ### UART
+
 * #### Diagrama de Caja Negra
+
 ![uart bb rev1](https://user-images.githubusercontent.com/24497588/36355493-14328448-14b2-11e8-9052-7f08852c1674.png)
+
 ------------------------------------------------------------------------------------------------------------------
+
 * #### Descripción Funcional
+
+_UART Tx:_
+
 ![tx flow](https://user-images.githubusercontent.com/24497588/36355572-2ec609aa-14b3-11e8-9d65-a4eca2a05919.png)
-------------------------------------------------------------------------------------------------------------------
+
+_UART Rx:_
+
 ![rx flow](https://user-images.githubusercontent.com/24497588/36355573-36d75220-14b3-11e8-97a7-9ded3299ca49.png)
+
 ------------------------------------------------------------------------------------------------------------------
+
 * #### Descripción Estructural
-![rx structural](https://user-images.githubusercontent.com/24497588/36355589-7d342ca2-14b3-11e8-9924-e701ccb19739.png)
-------------------------------------------------------------------------------------------------------------------
+
+_UART Tx:_
+
 ![tx structural](https://user-images.githubusercontent.com/24497588/36355590-7e09aa76-14b3-11e8-86a3-72c4ea375a7a.png)
+
+_UART Rx:_
+
+![rx structural](https://user-images.githubusercontent.com/24497588/36355589-7d342ca2-14b3-11e8-9924-e701ccb19739.png)
+
 ------------------------------------------------------------------------------------------------------------------
+
 ### LSY-201 JPEG Camera Module
+
 * #### Diagrama de Caja Negra
 ![ls-y201 black box](https://user-images.githubusercontent.com/24497588/36459493-f6fd54ee-1681-11e8-8716-6e743a2c79df.jpg)
+
 ------------------------------------------------------------------------------------------------------------------
+
 * #### Descripción Funcional
 
 _Camera Initialisation:_
@@ -51,9 +72,11 @@ _Capture a JPEG Picture:_
 _Communication Protocol:_
 
 ![communication protocol](https://user-images.githubusercontent.com/24497588/36459078-24f3e8ce-1680-11e8-9ab2-d2290c35b15f.png)
+
 ------------------------------------------------------------------------------------------------------------------
 * #### Mapa de Memoria
-<img width="835" alt="lsy-201 uart memory map" src="https://user-images.githubusercontent.com/24497588/36458291-22170036-167c-11e8-8243-4171e640def6.png">
+
+<img width="468" alt="lsy-201 uart memory map" src="https://user-images.githubusercontent.com/24497588/36459617-748c40dc-1682-11e8-9f60-ba5594217568.png">
 
 ## Módulo de Servomotores (PWM)
 
