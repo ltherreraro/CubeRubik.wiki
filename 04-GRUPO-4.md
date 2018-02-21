@@ -265,6 +265,8 @@ El protocolo SPI (Serial Peripheral Interface) es un estándar de comunicaciones
 
 ## Plan de trabajo
 
-<img width="388" alt="screen shot 2018-02-14 at 09 55 03" src="https://user-images.githubusercontent.com/24497588/36210762-48fe1b44-116d-11e8-9d69-b52aefed66e6.png">
+A continuación se presenta el plan de trabajo previsto para el desarrollo del proyecto durante el primer semestre del 2018:
+
+<img width="388" alt="workplan" src="https://user-images.githubusercontent.com/24497588/36459152-9ee8ba4c-1680-11e8-855c-4800104f7159.png">
 
 ## Referencias:
