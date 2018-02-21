@@ -41,11 +41,13 @@
 ![tx structural](https://user-images.githubusercontent.com/24497588/36355590-7e09aa76-14b3-11e8-86a3-72c4ea375a7a.png)
 
 #### LSY-201 JPEG Camera Module
-
+Camera Initialisation:
 ![lsy-201 initialisation](https://user-images.githubusercontent.com/24497588/36355575-3aa82730-14b3-11e8-93bf-a688afc41a3a.png)
 __________________________________________________________________________________________________________________
+Capture a JPEG Picture:
 ![lsy-201 picture taking process](https://user-images.githubusercontent.com/24497588/36355576-3daba056-14b3-11e8-9459-bea21a07c0cc.png)
 __________________________________________________________________________________________________________________
+Communication Protocol:
 ![communication protocol](https://user-images.githubusercontent.com/24497588/36458368-750b4b76-167c-11e8-9bb9-bc191a174aeb.png)
 
 * #### Mapa de Memoria
