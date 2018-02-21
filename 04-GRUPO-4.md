@@ -93,10 +93,6 @@ Un GPIO es un pin genérico en un chip, cuyo comportamiento es controlable por e
 
 #### Diagrama de Caja Negra
 
-* #### PWM
-
-![pwm](https://user-images.githubusercontent.com/24497588/36358032-4d5ced94-14d5-11e8-8527-2f1dcd10c9ad.png)
-
 * #### GPIO
 
 <img width="523" alt="gpio bb diagram" src="https://user-images.githubusercontent.com/24497588/36355333-8bf055c6-14af-11e8-984e-75421aa79ba2.png">
