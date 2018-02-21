@@ -159,7 +159,7 @@ _SSD Interna Nexys4:_
 
 #### Mapa de Memoria
 
-<img width="225" alt="microsd memory map" src="https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/External%20Memory/Captura%20de%20pantalla%202018-02-17%20a%20la(s)%2010.16.04%20p.m..png">
+
 
 ## Plan de trabajo
 
