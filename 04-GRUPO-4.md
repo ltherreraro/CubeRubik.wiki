@@ -50,7 +50,7 @@ _Capture a JPEG Picture:_
 
 _Communication Protocol:_
 
-![communication protocol](https://user-images.githubusercontent.com/24497588/36458641-dc11de88-167d-11e8-8c4b-9abe6d0c5ce2.png)
+![communication protocol](https://user-images.githubusercontent.com/24497588/36459078-24f3e8ce-1680-11e8-9ab2-d2290c35b15f.png)
 ------------------------------------------------------------------------------------------------------------------
 * #### Mapa de Memoria
 <img width="835" alt="lsy-201 uart memory map" src="https://user-images.githubusercontent.com/24497588/36458291-22170036-167c-11e8-8243-4171e640def6.png">
