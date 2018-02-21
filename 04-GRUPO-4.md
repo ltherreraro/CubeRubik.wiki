@@ -48,8 +48,8 @@ ________________________________________________________________________________
 _Capture a JPEG Picture_
 ![lsy-201 picture taking process](https://user-images.githubusercontent.com/24497588/36355576-3daba056-14b3-11e8-9459-bea21a07c0cc.png)
 __________________________________________________________________________________________________________________
+![communication protocol](https://user-images.githubusercontent.com/24497588/36458641-dc11de88-167d-11e8-8c4b-9abe6d0c5ce2.png)
 _Communication Protocol_
-![communication protocol](https://user-images.githubusercontent.com/24497588/36458368-750b4b76-167c-11e8-9bb9-bc191a174aeb.png)
 __________________________________________________________________________________________________________________
 * #### Mapa de Memoria
 
