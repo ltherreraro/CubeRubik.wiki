@@ -50,7 +50,7 @@
 
 * #### Mapa de Memoria
 
-<img width="223" alt="screen shot 2018-02-14 at 10 37 06" src="https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/Camera/Captura%20de%20pantalla%202018-02-18%20a%20la(s)%202.26.16%20p.m..png">
+<img width="835" alt="lsy-201 uart memory map" src="https://user-images.githubusercontent.com/24497588/36458291-22170036-167c-11e8-8243-4171e640def6.png">
 
 ## Módulo de Servomotores (PWM)
 
