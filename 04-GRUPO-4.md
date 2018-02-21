@@ -11,7 +11,7 @@
 * Aplicación del algoritmo para resolver el cubo de manera que no sea necesario registrar el estado actual del mismo después de cada movimiento.
 * Desarrollo del mecanismo que permite aplicar los algoritmos al cubo girando 90º una cara a la vez.
 * Comunicación inalámbrica para indicar los estados del robot.
-------------------------------------------------------------------------------------------------------------------
+
 ## Módulo de Cámara
 ![lsy201 picture](https://user-images.githubusercontent.com/24497588/36355300-125b8d52-14af-11e8-905d-5bcbfc8026aa.jpg)
 * Referencia propuesta: LinkSprite LS-Y201 Serial Port Camera Module
@@ -39,14 +39,18 @@ ________________________________________________________________________________
 _Insert image here..._
 ------------------------------------------------------------------------------------------------------------------
 * #### Descripción Funcional
-_Camera Initialisation_
+
+_Camera Initialisation:_
+
 ![lsy-201 initialisation](https://user-images.githubusercontent.com/24497588/36355575-3aa82730-14b3-11e8-93bf-a688afc41a3a.png)
-------------------------------------------------------------------------------------------------------------------
-_Capture a JPEG Picture_
+
+_Capture a JPEG Picture:_
+
 ![lsy-201 picture taking process](https://user-images.githubusercontent.com/24497588/36355576-3daba056-14b3-11e8-9459-bea21a07c0cc.png)
-------------------------------------------------------------------------------------------------------------------
+
+_Communication Protocol:_
+
 ![communication protocol](https://user-images.githubusercontent.com/24497588/36458641-dc11de88-167d-11e8-8c4b-9abe6d0c5ce2.png)
-_Communication Protocol_
 ------------------------------------------------------------------------------------------------------------------
 * #### Mapa de Memoria
 <img width="835" alt="lsy-201 uart memory map" src="https://user-images.githubusercontent.com/24497588/36458291-22170036-167c-11e8-8243-4171e640def6.png">
