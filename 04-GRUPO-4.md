@@ -46,7 +46,7 @@
 
 ![lsy-201 picture taking process](https://user-images.githubusercontent.com/24497588/36355576-3daba056-14b3-11e8-9459-bea21a07c0cc.png)
 
-<img width="516" alt="communication protocol" src="https://user-images.githubusercontent.com/24497588/36355577-412dd370-14b3-11e8-97fb-d3131a82b9e5.png">
+![communication protocol](https://user-images.githubusercontent.com/24497588/36458368-750b4b76-167c-11e8-9bb9-bc191a174aeb.png)
 
 * #### Mapa de Memoria
 
