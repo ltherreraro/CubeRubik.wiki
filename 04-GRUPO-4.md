@@ -69,7 +69,7 @@ _Communication Protocol:_
 
 <img width="468" alt="lsy-201 uart memory map" src="https://user-images.githubusercontent.com/24497588/36459617-748c40dc-1682-11e8-9f60-ba5594217568.png">
 
-## Módulo de Servomotores (GPIO)
+## Módulo de Servomotores (PWM/GPIO)
 
 ![0002238_towerpro-mg996r-metal-gear-servo-motor](https://user-images.githubusercontent.com/24497588/36211943-a5ea9406-1170-11e8-99f3-9719c79c2da6.jpeg)
 
@@ -79,13 +79,23 @@ _Communication Protocol:_
 * Precio (unidad): COP 23,200
 * Enlace de compra: https://www.ardobot.com/servomotor-mg996r-pi-oneria-metalica.html?___store=english&gclid=EAIaIQobChMI2L2Qytml2QIVEwaGCh2XgQbnEAQYASABEgJPOvD_BwE
 
-* #### GPIO
+ #### PWM
+
+Es una técnica que consiste en variar el ancho de pulso de una señal cuadrada de tensión con el objetivo de controlar la cantidad de potencia administrada a los componentes o elementos electrónicos conectados. 
+
+![pwm](https://user-images.githubusercontent.com/24497588/36634356-4c36d664-1971-11e8-9213-10e0203d5ebb.png)
+
+* #### Diagrama de Caja Negra
+
+![pwm black box](https://user-images.githubusercontent.com/24497588/36634355-4c1ef102-1971-11e8-9a53-e3b20998868b.png)
+
+* #### Mapa de Memoria
+
+ #### GPIO
 
 Un GPIO es un pin genérico en un chip, cuyo comportamiento es controlable por el usuario en tiempo de ejecución. Estos pines GPIO no tienen ningún propósito especial definido, y no se utilizan de forma predeterminada. 
 
-#### Diagrama de Caja Negra
-
-* #### GPIO
+* #### Diagrama de Caja Negra
 
 <img width="523" alt="gpio bb diagram" src="https://user-images.githubusercontent.com/24497588/36355333-8bf055c6-14af-11e8-984e-75421aa79ba2.png">
 
