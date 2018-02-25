@@ -153,6 +153,8 @@ El protocolo SPI (Serial Peripheral Interface) es un estándar de comunicaciones
 
 _Protocolo SPI:_
 
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/External%20Memory/Time%20diagram.png)
+
 ![spi](https://user-images.githubusercontent.com/24497588/36358379-8ec4442a-14db-11e8-8161-4b1a95441e2c.png)
 
 _SSD Interna Nexys4:_
