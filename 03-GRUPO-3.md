@@ -46,7 +46,14 @@ Son controlados mediante PWM (Pulse Width Modulation), como se muestra a continu
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/pwm.png)
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/caja%20negra%20servo.png)
+DIAGRAMA DE FLUJO SERVOMOTOR
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/DIAGRAMA%20FLUJO%20SERVOMOTOR.png)
+
+CAJA NEGRA SERVOMOTORES
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/Caja%20negra%20servo.png)
+
 
 ### MODULO BLUETOOTH
  Se empleara para intercambiar información entre el modulo bluetooth y la FPGA utilizando el protocolo de comunicación UART (Universal Asynchronous Receiver-Transmitter, en español: Transmisor-Receptor Asíncrono Universal, se encarga de controlar los puertos y dispositivos serie)
