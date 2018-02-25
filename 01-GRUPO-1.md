@@ -26,17 +26,9 @@
 ## Descripción de perifericos del sistema
 #Servomotor: Se escogió un servomotor AR-3606HB por ser un motor de rapida (71RPM) y continua rotación (360°) que además posee una fuerza considerable para este tipo de aplicaciones (0.66 N-m).
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/specificationservo.png)
- 
 
 Camara: Se escogió una camara OV2640 una camara de 2MP que provee una salida de 8 bits en 4 diferentes formatos y que se comunica a traves de puerto serial siendo una Serial Camera Control Bus (SCCB)
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/specificationcamera.png)
-
-
-Diagrama de bloques camara.
-
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/Diagramadebloquescamara.png)
 
 ## Descripción de la caja Funcional  (in/out)
 
@@ -44,8 +36,8 @@ SERVOMOTOR AR-3606HB
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/servo.png)
 
 CAMARA MOSFET OV2640
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/CAMERAOV2640.png)
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/CAMERA20.png)
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/camara.png)
 
 
 WIFI: MRF24WG0MA/MB
