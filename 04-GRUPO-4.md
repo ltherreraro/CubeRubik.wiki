@@ -143,9 +143,9 @@ _UART Rx:_
 
 ## Módulo de Memoria: SSD Interna Nexys4 (SPI)
 
-* Referencia propuesta: -----
+* Referencia propuesta: S25FL032S
 * Protocolo de comunicación: SPI
-* Datasheet: -----
+* Datasheet: https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/External%20Memory/002-00650_S25FL032P_32-Mbit_3.0_V_Flash_Memory_Dat-933047.pdf
 
 El protocolo SPI (Serial Peripheral Interface) es un estándar de comunicaciones, usado principalmente para la transferencia de información entre circuitos integrados en equipos electrónicos. Este protocolo es un estándar para controlar casi cualquier dispositivo electrónico digital que acepte comunicación sincrónica.
 
