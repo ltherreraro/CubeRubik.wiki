@@ -31,7 +31,9 @@
 - Camara: Se escogió una camara OV2640 una camara de 2MP que provee una salida de 8 bits en 6 diferentes formatos (UXGA, SVGA,CIF, RAW, RGB 565/555 ) y  se comunica a través de puerto serial siendo una Serial Camera Control Bus (SCCB)
 ## Descripción Diagrama funcional  (in/out)
 SERVOMOTOR FUTABA 3003
+
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/Diagramaservo.jpg)
+
 ## Descripción de la caja Funcional  (in/out)
 
 SERVOMOTOR FUTABA 3003
