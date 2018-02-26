@@ -87,7 +87,7 @@ Bluetooth
 
 Servomotores
 
-https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/mem_pwm.png
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/mem_pwm.png)
  
 ## PLAN DE TRABAJO
 
