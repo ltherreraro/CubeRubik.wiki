@@ -44,7 +44,7 @@ El protocolo UART es un protocolo duplex serial, este protocolo es asíncrono, e
 
 ## Descripción de la caja Funcional  (in/out) PWM
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/PWM.png)
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/DiagramaPWM.png)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/Diagrama_PWM.png)
 
 
 ## Arquitectura del periférico:
