@@ -46,6 +46,7 @@ El protocolo UART es un protocolo duplex serial, este protocolo es asíncrono, e
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/PWM.png)
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/Diagrama_PWM.png)
 
+![](https://github.com/ltherreraroCubeRubik/HW/02GRUPO2/03document/IMG-20180225-WA0056.jpg)
 
 ## Arquitectura del periférico:
 
