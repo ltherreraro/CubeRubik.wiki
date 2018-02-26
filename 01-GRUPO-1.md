@@ -32,7 +32,7 @@
 ## Descripción Diagrama funcional  (in/out)
 SERVOMOTOR FUTABA 3003
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/Diagramaservo.jpg)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/bloqueservos.jpg)
 
 ## Descripción de la caja Funcional  (in/out)
 
