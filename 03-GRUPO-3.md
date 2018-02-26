@@ -18,7 +18,6 @@ _CAJA FUNCIONAL (IN/OUT) camara_
 1[](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/camara.png)
 
 _CAJA FUNCIONAL (IN/OUT) driver camara_
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/image.png)
 
 ### MEMORIA SD
  Esta memoria se empleará para el almacenamiento de las imágenes tomadas por la cámara o para almacenar la información necesaria para la solución del cubo Rubik, emplea protocolo SCCB (serial camera control bus). 
@@ -53,6 +52,8 @@ DIAGRAMA DE FLUJO SERVOMOTOR
 CAJA NEGRA SERVOMOTORES
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/Caja%20negra%20servo.png)
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/caja_pwm.png)
 
 
 ### MODULO BLUETOOTH
