@@ -68,7 +68,7 @@ Micro SD
 
 Servo Motores
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/memoriaServo.png)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/mapaservos.jpg)
 
 
 ## Cronograma De Trabajo
