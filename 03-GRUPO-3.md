@@ -84,8 +84,10 @@ Memoria SD
 Bluetooth
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/mapa%20bt.png)
+
 Servomotores
 
+https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/mem_pwm.png
  
 ## PLAN DE TRABAJO
 
