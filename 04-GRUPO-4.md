@@ -91,6 +91,8 @@ Es una técnica que consiste en variar el ancho de pulso de una señal cuadrada 
 
 * #### Mapa de Memoria
 
+<img width="465" alt="pwm memory map" src="https://user-images.githubusercontent.com/24497588/36823834-176d6e34-1ccd-11e8-9797-b5231fd75bdb.png">
+
  #### GPIO
 
 Un GPIO es un pin genérico en un chip, cuyo comportamiento es controlable por el usuario en tiempo de ejecución. Estos pines GPIO no tienen ningún propósito especial definido, y no se utilizan de forma predeterminada. 
