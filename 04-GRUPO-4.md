@@ -87,7 +87,7 @@ Es una técnica que consiste en variar el ancho de pulso de una señal cuadrada 
 
 * #### Diagrama de Caja Negra
 
-![pwm black box](https://user-images.githubusercontent.com/24497588/36634355-4c1ef102-1971-11e8-9a53-e3b20998868b.png)
+![pwm black box](https://user-images.githubusercontent.com/24497588/36823111-784f9212-1cc9-11e8-8b20-4bb997e51f76.png)
 
 * #### Mapa de Memoria
 
