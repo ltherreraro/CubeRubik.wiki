@@ -35,6 +35,9 @@ SERVOMOTOR FUTABA 3003
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/bloqueservos.jpg)
 
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/Funcionalcamara.png)
+
+
 ## Descripción de la caja Funcional  (in/out)
 
 SERVOMOTOR FUTABA 3003
