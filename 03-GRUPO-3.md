@@ -24,9 +24,13 @@ _CAJA FUNCIONAL (IN/OUT) driver camara_
 ### MEMORIA SD
  Esta memoria se empleará para el almacenamiento de las imágenes tomadas por la cámara o para almacenar la información necesaria para la solución del cubo Rubik, emplea protocolo SCCB (serial camera control bus). 
 
+_CAJA (IN/OUT) Driver micro SD_
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/driver%20SD.png)
+
 _CAJA FUNCIONAL (IN/OUT) micro SD_
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/01datasheet/CAJA%20NEGRA%20MICRO%20SD.png)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/Diagrama%20funcional%20MICRO%20SD.png)
 
 **_PROTOCOLO SPI_**
 
