@@ -21,7 +21,8 @@
 * Enlace de compra: https://www.amazon.com/gp/product/B016PZIP3C
 
 ### Diagrama de Caja Negra
-![ls-y201 black box](https://user-images.githubusercontent.com/24497588/36459493-f6fd54ee-1681-11e8-8716-6e743a2c79df.jpg)
+
+![camera black box](https://user-images.githubusercontent.com/24497588/36984871-d044b3d8-2063-11e8-9d06-0bacc0296e46.png)
 
 ### Descripción Funcional
 
