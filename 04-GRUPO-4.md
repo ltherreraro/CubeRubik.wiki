@@ -14,7 +14,7 @@
 
 ## 1) Módulo de Cámara
 ![lsy201 picture](https://user-images.githubusercontent.com/24497588/36355300-125b8d52-14af-11e8-905d-5bcbfc8026aa.jpg)
-* Referencia propuesta: LinkSprite LS-Y201 Serial Port Camera Module
+* Referencia: LinkSprite LS-Y201 Serial Port Camera Module
 * Protocolo de comunicación: UART
 * Datasheet: https://www.sparkfun.com/datasheets/Sensors/Imaging/1274419957.pdf 
 * Precio: COP 120,000
@@ -45,7 +45,7 @@ _Communication Protocol:_
 
 ![0002238_towerpro-mg996r-metal-gear-servo-motor](https://user-images.githubusercontent.com/24497588/36211943-a5ea9406-1170-11e8-99f3-9719c79c2da6.jpeg)
 
-* Referencia propuesta: MG996R
+* Referencia: MG996R
 * Protocolo de comunicación: PWM/GPIO
 * Datasheet: www.electronicoscaldas.com/datasheet/MG996R_Tower-Pro.pdf
 * Precio (unidad): COP 23,200
@@ -81,7 +81,7 @@ Un GPIO es un pin genérico en un chip, cuyo comportamiento es controlable por e
 
 ![hc-06 picture](https://user-images.githubusercontent.com/24497588/36355417-d82ea266-14b0-11e8-8b5f-611d9828ebea.jpg)
 
-* Referencia propuesta: HC-06 Bluetooth Module
+* Referencia: HC-06 Bluetooth Module
 * Protocolo de comunicación: UART
 * Datasheet: www.electronicoscaldas.com/datasheet/HC-Serial-Bluetooth-Products-User-Instructional-Manual_Wavesen.pdf
 * Precio: COP 15,000
@@ -117,7 +117,7 @@ _UART Rx:_
 
 ## 4) Módulo de Memoria: SSD Interna Nexys4 (SPI)
 
-* Referencia propuesta: S25FL032S
+* Referencia: S25FL032S
 * Protocolo de comunicación: SPI
 * Datasheet: https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/External%20Memory/002-00650_S25FL032P_32-Mbit_3.0_V_Flash_Memory_Dat-933047.pdf
 
