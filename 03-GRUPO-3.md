@@ -49,11 +49,9 @@ DIAGRAMA DE FLUJO SERVOMOTOR
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/DIAGRAMA%20FLUJO%20SERVOMOTOR.png)
 
-CAJA NEGRA SERVOMOTORES
+CAJA DRIVER SERVOMOTORES
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/Caja%20negra%20servo.png)
-
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/caja_pwm.png)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/driver%20servo.png)
 
 
 ### MODULO BLUETOOTH
