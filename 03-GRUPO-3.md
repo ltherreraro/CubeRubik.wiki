@@ -15,9 +15,11 @@ El proyecto consiste en un robot con la capacidad para solucionar cubos Rubik au
 ### CAMARA OV7670DS
  La cámara se encarga de la captura de imagen inicial de las 6 caras del cubo en su estado revuelto para el posterior análisis de la posición de los colores.   
 _CAJA FUNCIONAL (IN/OUT) camara_
-1[](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/camara.png)
+
 
 _CAJA FUNCIONAL (IN/OUT) driver camara_
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/DRIVER%20CAMARA%207670.png)
 
 ### MEMORIA SD
  Esta memoria se empleará para el almacenamiento de las imágenes tomadas por la cámara o para almacenar la información necesaria para la solución del cubo Rubik, emplea protocolo SCCB (serial camera control bus). 
