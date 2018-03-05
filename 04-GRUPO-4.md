@@ -137,8 +137,9 @@ _SSD Interna Nexys4:_
 
 ### Mapa de Memoria
 
-<img width="469" alt="artix 7 internal ssd memory map" src="https://user-images.githubusercontent.com/24497588/36461037-8439f6c6-1689-11e8-9340-78e8ccb97526.png">
+<img width="500" height="300" alt="artix 7 internal ssd memory map" src="https://user-images.githubusercontent.com/24497588/36461037-8439f6c6-1689-11e8-9340-78e8ccb97526.png">
+
 
 ## 5) Plan de trabajo
 
-<img width="388" alt="screen shot 2018-02-14 at 09 55 03" src="https://user-images.githubusercontent.com/24497588/36210762-48fe1b44-116d-11e8-9d69-b52aefed66e6.png">
+<img width="500" height="300" alt="screen shot 2018-02-14 at 09 55 03" src="https://user-images.githubusercontent.com/24497588/36210762-48fe1b44-116d-11e8-9d69-b52aefed66e6.png">
