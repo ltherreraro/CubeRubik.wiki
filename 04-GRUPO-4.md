@@ -142,4 +142,4 @@ _SSD Interna Nexys4:_
 
 ## 5) Plan de trabajo
 
-<img width="500" height="300" alt="screen shot 2018-02-14 at 09 55 03" src="https://user-images.githubusercontent.com/24497588/36210762-48fe1b44-116d-11e8-9d69-b52aefed66e6.png">
+<img width="388" alt="workplan" src="https://user-images.githubusercontent.com/24497588/36459152-9ee8ba4c-1680-11e8-855c-4800104f7159.png">
