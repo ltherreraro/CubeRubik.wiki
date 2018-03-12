@@ -26,7 +26,7 @@
 
 ### Diagrama de Caja Negra (FIFO)
 
-![fifo black box](https://user-images.githubusercontent.com/24497588/37283315-87912f60-25c5-11e8-8a07-ee957cfa6b21.png)
+![fifo black box](https://user-images.githubusercontent.com/24497588/37283549-61926e0e-25c6-11e8-89af-54be79108048.png)
 
 ### Descripción Funcional
 
