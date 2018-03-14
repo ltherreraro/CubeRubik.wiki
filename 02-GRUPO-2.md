@@ -42,7 +42,7 @@ El protocolo UART es un protocolo duplex serial, este protocolo es asíncrono, e
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/bloquesuart.png)
 ## Descripción de la caja Funcional  (in/out) Camara
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/bloques_OV7670.png)
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/bloques_LS-Y201.png)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/camaraf.png)
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/03document/camara.png)
 
 ## Descripción de la caja Funcional  (in/out) PWM
