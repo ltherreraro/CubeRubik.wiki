@@ -22,6 +22,8 @@
 
 ### Diagrama de Caja Negra 
 
+![black box diagram](https://user-images.githubusercontent.com/24497588/37633796-caa38a9e-2bc1-11e8-83e0-adab3e053625.jpeg)
+
 ### Descripción Funcional
 
 _Camera Initialisation:_
