@@ -20,13 +20,7 @@
 * Precio: COP 120,000
 * Enlace de compra: https://www.amazon.com/gp/product/B016PZIP3C
 
-### Diagrama de Caja Negra (LS-Y201)
-
-![camera black box](https://user-images.githubusercontent.com/24497588/36984871-d044b3d8-2063-11e8-9d06-0bacc0296e46.png)
-
-### Diagrama de Caja Negra (FIFO)
-
-<img width="781" alt="fifo black box" src="https://user-images.githubusercontent.com/24497588/37295828-2b9d4e92-25e7-11e8-9455-302d27bcfd04.png">
+### Diagrama de Caja Negra 
 
 ### Descripción Funcional
 
