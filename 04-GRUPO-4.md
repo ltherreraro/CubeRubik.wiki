@@ -2,8 +2,8 @@
 
 ## Integrantes del equipo de trabajo:
 * Juan Diego Ocampo M. (jdocampom@unal.edu.co).
-* Raúl Felipe Morales R. (rafmoralesri@unal.edu.co).
 * Óscar Julian Umaña B. (ojumanab@unal.edu.co).
+* Raúl Felipe Morales R. (rafmoralesri@unal.edu.co).
 
 ## Especificaciones
 
