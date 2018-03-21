@@ -22,7 +22,11 @@
 
 ### Diagrama de Caja Negra 
 
+_Cámara LS-Y201:_
 ![black box diagram](https://user-images.githubusercontent.com/24497588/37633796-caa38a9e-2bc1-11e8-83e0-adab3e053625.jpeg)
+
+_FIFO:_
+![fifo black box](https://user-images.githubusercontent.com/24497588/37714398-6f33da5c-2ce7-11e8-9321-bd451e952f77.jpg)
 
 ### Descripción Funcional
 
