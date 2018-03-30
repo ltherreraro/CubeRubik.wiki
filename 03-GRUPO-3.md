@@ -14,6 +14,7 @@ El proyecto consiste en un robot con la capacidad para solucionar cubos Rubik au
 
 ### CAMARA OV7670DS
  La cámara se encarga de la captura de imagen inicial de las 6 caras del cubo en su estado revuelto para el posterior análisis de la posición de los colores.   
+
 _CAJA FUNCIONAL (IN/OUT) camara_
 
 
