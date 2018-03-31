@@ -134,11 +134,11 @@ _Protocolo SPI:_
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/External%20Memory/Time%20diagram.png)
 
-![spi](https://user-images.githubusercontent.com/24497588/36358379-8ec4442a-14db-11e8-8161-4b1a95441e2c.png)
+<img width="946" alt="spi black box" src="https://user-images.githubusercontent.com/24497588/38167217-5e6264c4-34f7-11e8-9132-57b178988904.png">
 
 _SSD Interna Nexys4:_
 
-![artix7ssd-spi black box](https://user-images.githubusercontent.com/24497588/36460811-2cf81466-1688-11e8-98d8-7b795eb11f6c.png)
+<img width="860" alt="artix 7 spi" src="https://user-images.githubusercontent.com/24497588/38167216-5e4e8f1c-34f7-11e8-9aea-151a13d1ccb0.png">
 
 ### Mapa de Memoria
 
