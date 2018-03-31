@@ -44,7 +44,7 @@ _Communication Protocol:_
 
 ### Mapa de Memoria
 
-<img width="468" alt="lsy-201 uart memory map" src="https://user-images.githubusercontent.com/24497588/36459617-748c40dc-1682-11e8-9f60-ba5594217568.png">
+<img width="804" alt="camera mm" src="https://user-images.githubusercontent.com/24497588/38167271-2ecf8254-34f8-11e8-8481-7ba615129152.png">
 
 ## 2) Módulo de Servomotores (PWM/GPIO)
 
@@ -68,7 +68,7 @@ Es una técnica que consiste en variar el ancho de pulso de una señal cuadrada 
 
 ### Mapa de Memoria
 
-<img width="465" alt="pwm memory map" src="https://user-images.githubusercontent.com/24497588/36823834-176d6e34-1ccd-11e8-9797-b5231fd75bdb.png">
+<img width="626" alt="pwm mm" src="https://user-images.githubusercontent.com/24497588/38167273-2ef92fbe-34f8-11e8-8688-a306c589ac0d.png">
 
 ## 2.2) GPIO
 
@@ -80,7 +80,7 @@ Un GPIO es un pin genérico en un chip, cuyo comportamiento es controlable por e
 
 ### Mapa de Memoria
 
-<img width="471" alt="gpio memory map" src="https://user-images.githubusercontent.com/24497588/36460471-86256cb6-1686-11e8-822c-3262ed8e0b9c.png">
+<img width="842" alt="gpio mm" src="https://user-images.githubusercontent.com/24497588/38167272-2ee529c4-34f8-11e8-98bb-4db35bef5179.png">
 
 ## 3) Módulo de comunicación inalámbrica por Bluetooth
 
@@ -118,7 +118,7 @@ _UART Rx:_
 
 ### Mapa de Memoria
 
-<img width="469" alt="uart memory map" src="https://user-images.githubusercontent.com/24497588/36460470-84bf567a-1686-11e8-8673-ab715d459e97.png">
+<img width="843" alt="uart mm" src="https://user-images.githubusercontent.com/24497588/38167276-2f220f60-34f8-11e8-939c-3389e541cd49.png">
 
 ## 4) Módulo de Memoria: SSD Interna Nexys4 (SPI)
 
@@ -142,7 +142,7 @@ _SSD Interna Nexys4:_
 
 ### Mapa de Memoria
 
-<img width="469" alt="artix 7 internal ssd memory map" src="https://user-images.githubusercontent.com/24497588/36461037-8439f6c6-1689-11e8-9340-78e8ccb97526.png">
+<img width="842" alt="spi mm" src="https://user-images.githubusercontent.com/24497588/38167274-2f0d2cd0-34f8-11e8-931c-4d4beb725b6c.png">
 
 ## 5) Plan de trabajo
 
