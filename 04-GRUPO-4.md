@@ -40,7 +40,7 @@ _Capture a JPEG Picture:_
 
 _Communication Protocol:_
 
-![communication protocol](https://user-images.githubusercontent.com/24497588/36459078-24f3e8ce-1680-11e8-9ab2-d2290c35b15f.png)
+![communication protocol](https://user-images.githubusercontent.com/24497588/38167385-f088b856-34f9-11e8-8d48-33e5fd97f587.jpg)
 
 ### Mapa de Memoria
 
@@ -146,4 +146,4 @@ _SSD Interna Nexys4:_
 
 ## 5) Plan de trabajo
 
-<img width="388" alt="workplan" src="https://user-images.githubusercontent.com/24497588/36459152-9ee8ba4c-1680-11e8-855c-4800104f7159.png">
+<img width="935" alt="workplan" src="https://user-images.githubusercontent.com/24497588/38167387-f09e6390-34f9-11e8-9270-6e664843d535.png">
