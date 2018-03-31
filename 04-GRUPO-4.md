@@ -23,10 +23,10 @@
 ### Diagrama de Caja Negra 
 
 _Cámara LS-Y201:_
-![black box diagram](https://user-images.githubusercontent.com/24497588/37633796-caa38a9e-2bc1-11e8-83e0-adab3e053625.jpeg)
+![camera_fifo](https://user-images.githubusercontent.com/24497588/38167424-668b5b6c-34fa-11e8-9d1b-6ca6810e3e35.jpeg)
 
 _FIFO:_
-![fifo black box](https://user-images.githubusercontent.com/24497588/37714398-6f33da5c-2ce7-11e8-9321-bd451e952f77.jpg)
+![fifo](https://user-images.githubusercontent.com/24497588/38167425-669fcca0-34fa-11e8-8e62-26dce5439efc.jpeg)
 
 ### Descripción Funcional
 
@@ -64,7 +64,11 @@ Es una técnica que consiste en variar el ancho de pulso de una señal cuadrada 
 
 ### Diagrama de Caja Negra
 
-![pwm black box](https://user-images.githubusercontent.com/24497588/36823111-784f9212-1cc9-11e8-8b20-4bb997e51f76.png)
+![pwm](https://user-images.githubusercontent.com/24497588/38167427-66d6b648-34fa-11e8-9618-018032b4c44d.jpeg)
+
+_Diagrama (Wishbone):_
+
+![pwm_wb](https://user-images.githubusercontent.com/24497588/38167426-66b5700a-34fa-11e8-8b88-114bf9d94f08.jpeg)
 
 ### Mapa de Memoria
 
