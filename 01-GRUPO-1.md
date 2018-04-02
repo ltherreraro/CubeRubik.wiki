@@ -39,7 +39,7 @@ CAMARA MOSFET OV2640
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/Funcionalcamara.png)
 
-CAMARA MOSFET OV2640
+FIFO
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/fifo.png)
 
