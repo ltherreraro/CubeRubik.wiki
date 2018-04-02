@@ -25,12 +25,12 @@
 _Cámara LS-Y201:_
 ![camera_fifo](https://user-images.githubusercontent.com/24497588/38167424-668b5b6c-34fa-11e8-9d1b-6ca6810e3e35.jpeg)
 
-_FIFO:_
-![fifo](https://user-images.githubusercontent.com/24497588/38167425-669fcca0-34fa-11e8-8e62-26dce5439efc.jpeg)
-
 _Diagrama (Wishbone):_
 
 ![fifo_wb](https://user-images.githubusercontent.com/24497588/38204511-d72bd4a4-3668-11e8-9d24-5219edef2c93.jpeg)
+
+_FIFO:_
+![fifo](https://user-images.githubusercontent.com/24497588/38167425-669fcca0-34fa-11e8-8e62-26dce5439efc.jpeg)
 
 ### Descripción Funcional
 
