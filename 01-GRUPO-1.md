@@ -85,7 +85,7 @@ Micro SD
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/mapamemoria.PNG)
 
 Conexion mediante puente Wishbone
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/wishbourne.PNG)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/wishbourne.png)
 
 
 ## Cronograma De Trabajo
