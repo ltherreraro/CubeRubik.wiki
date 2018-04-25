@@ -6,8 +6,6 @@
 
 ### 2 David Felipe Nieto dfnietoa@unal.edu.co
 
-### 3 Simeón Daniel Camilo Nuñez Silva scnunezs@unal.edu.co
-
 
 ## Descripción general del sistema: (tomado del documento de clase).
 
