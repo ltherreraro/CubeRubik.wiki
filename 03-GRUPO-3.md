@@ -162,9 +162,15 @@ _CAJA FUNCIONAL (IN/OUT) BT_
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/bluetooth%203.png)
 
-### GPIO
+### GPIO (General Purpose Input/Output)
+
+Es, como su propio nombre indica, un sistema de E/S (Entrada/Salida) de propósito general, es decir, una serie de conexiones que se pueden usar como entradas o salidas para usos múltiples. Los GPIO representan la interfaz entre los dispositivos y el mundo exterior.
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/gpio.png)
+
+### UART (Universal Asynchronous Receiver-Transmitter)
+
+Es el dispositivo que controla los puertos y dispositivos serie. El UART toma bytes de datos y transmite los bits individuales de forma secuencial. En el destino, un segundo UART reensambla los bits en bytes completos. Se utiliza un UART para convertir la información transmitida entre su forma secuencial y paralela en cada terminal de enlace. Cada UART contiene un registro de desplazamiento que es el método fundamental de conversión entre las forma secuencial y paralela.
 
 
 ## MAPAS DE MEMORIA
