@@ -47,6 +47,36 @@ El protocolo SPI se compone de un bus de cuatro lineas las cuales son:
 
 La linea de reloj CLK es generada por el dispositivo maestro para sincronizar el intercambio de datos. La linea marcada como MOSI es la linea por medio de la cual el dipositivo maestro le envia datos al esclavo. La linea marcada como MISO permite el envio de datos desde el esclavo hacia el maestro. CS suspende o permite la comunicación entre el Maestro y el Esclavo.  
 
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/estructura%20general%20del%20protocolo%20spi.png)
+
+Existen cuatro modos en el cual se puede enviar información dependiendo de dos párametros basados en la señal de reloj. El primer de ellos es la polaridad y el segundo es la fase.
+
+
+* Modo 0: CPOL = 0 y CPHA = 0. Modo en el cual el estado del reloj permanece en estado lógico bajo y la información se       envía en cada transición de bajo a alto, es decir alto activo.
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/spi%20modo%200.png)    
+
+* Modo 1: CPOL = 0 y CPHA = 1. Modo en el cual el estado del reloj permanece en estado lógico bajo y la información se envía en cada transición de alto a bajo, es decir bajo activo.
+    
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/spi%20modo%201.png)
+
+* Modo 2: CPOL = 1 y CPHA = 0. Modo en el cual el estado del reloj permanece en estado lógico alto y la información se envía en cada transición de bajo a alto, es decir alto activo.
+    
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/spi%20modo%202.png)
+
+* Modo 3: CPOL = 1 y CPHA = 1. Modo en el cual el estado del reloj permanece en estado lógico alto y la información se envía en cada transición de alto a bajo, es decir bajo activo.
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/spi%20modo%203.png)
+
+La mayoría de los dispositivos SPI pueden soportar al menos 2 modos de los 4 antes mencionados.
+
+La manera en la cual estos dispositivos se conectan pueden ser de dos tipos: encadenado o paralelo. El de tipo encadenado las entrada del mosi de cada esclavo va conectada con el mosi del master para el primer caso o de su esclavo anterior para el resto. Además, se utiliza un único de selección de esclavo proveniente del maestro en forma paralela hacia cada esclavo.
+
+Por otro lado, en el tipo paralelo se utiliza un único mosi proviente del maestro en forma paralela hacia cada esclavo. Además, se adiciona una línea de selección de esclavo proveniente del maestro por cada esclavo que exista en el sistema.
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/spi%20tipo%20encadenado%20y%20paralelo.png)
+
+
 ### SERVOMOTORES MG90S
 
  Se encargan del movimiento de los brazos o pinzas del robot para el armado del cubo Rubik.   
