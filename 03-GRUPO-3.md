@@ -79,9 +79,22 @@ Por otro lado, en el tipo paralelo se utiliza un único mosi proviente del maest
 
 ### SERVOMOTORES MG90S
 
- Se encargan del movimiento de los brazos o pinzas del robot para el armado del cubo Rubik.   
+ Se encargan del movimiento de intrada y salida de los brazos, ademas de los giros de 90 - 0 - (-90) grados de las pinzas del robot para el armado del cubo Rubik.   
 
-Son controlados mediante PWM (Pulse Width Modulation), como se muestra a continuación
+Todos los servos disponen de tres cables, dos para alimentación Vcc y Gnd (4.8 a 6 [V]) y un tercero para aplicar el tren de pulsos de control, que hace que el circuito de control diferencial interno ponga el servo en la posición indicada.
+
+La frecuencia usada para mandar la secuencia de pulsos al servomotor es de 50 Hz esto significa que cada ciclo dura 20 ms, Las duraciones de cada pulso se interpretan como comandos de posicionamiento del motor, mientras que los espacios entre cada pulso son despreciados.
+
+Los servomotores funcionan por medio de la modulación por ancho de pulsos (también conocida como PWM, siglas en inglés de pulse-width modulation) de una señal o fuente de energía es una técnica en la que se modifica el ciclo de trabajo de una señal periódica (una senoidal o una cuadrada, por ejemplo), ya sea para transmitir información a través de un canal de comunicaciones o para controlar la cantidad de energía que se envía a una carga.
+
+El ciclo de trabajo de una señal periódica es el ancho relativo de su parte positiva en relación con el período. Expresado matemáticamente:
+
+                                                  D = τ/T 
+    * D = es el ciclo de trabajo
+    * τ = tao es el tiempo en que la función es positiva (ancho del pulso)
+    * T = es el período de la función 
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/servomotores.png)
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/pwm.png)
 
@@ -131,3 +144,9 @@ Servomotores
 ## PLAN DE TRABAJO
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/Plan%2520de%2520Trabajo.pdf.png)
+
+## REFERENCIAS
+
+SPI - http://panamahitek.com/como-funciona-el-protocolo-spi/
+
+SERVOMOTOR - http://www.ingmecafenix.com/electricidad-industrial/servomotor/
