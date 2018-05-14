@@ -96,7 +96,7 @@ El ciclo de trabajo de una señal periódica es el ancho relativo de su parte po
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/servomotores.png)
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/pwm.png)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/servo%20sg90%20y%20pwm.png)
 
 DIAGRAMA DE FLUJO SERVOMOTOR
 
