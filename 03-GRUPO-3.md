@@ -10,16 +10,22 @@
 
 El proyecto consiste en un robot con la capacidad para solucionar cubos Rubik automáticamente, este robot emplea 4 pinzas, 8 servo motores sg90 controlado por PWM, engranajes, una cámara OV2670DS de 2MP, un servo controlador pololu mini de 12 canales, inteligencia artificial, la cual se encargará de determinar los pasos necesarios para la solución del cubo Rubik. 
 
-Utilizando la camara OV2670DS se tomaran las fotos de las 6 caras del cubo, con las cuales al ser analizadas daran la informacion de las posiciones iniciales en las que se encuentra cada color de cada cuadricula del cubo.
+Utilizando la cámara OV2670DS se tomaran las fotos de las 6 caras del cubo, con las cuales al ser analizadas darán la información de las posiciones iniciales en las que se encuentra cada color de cada cuadricula del cubo.
 
-Al ser tomada la fotografia por la camara, la informacion sera enviada a la memoria FIFO desde donde sera enviada a la computadora para su analisis. 
+Al ser tomada la fotografía por la cámara, la información será enviada a la memoria FIFO desde donde será enviada a la computadora para su análisis. 
 
-Posteriormente esa informacion sera enviada al programa Cube explorer 5.13, que se encargara de arrojar el algoritmo de movimientos necesarios para resolver el cubo rubik, esta informacion es transmitida a los servomotores en su secuencia respectiva para que realicen los movimientos necesarios.
+Posteriormente esa información será enviada al programa Cube Explorer 5.13, que se encargara de arrojar el algoritmo de movimientos necesarios para resolver el cubo rubik, esta información es transmitida a los servomotores en su secuencia respectiva para que realicen los movimientos necesarios.
+
 
 ## DESCRIPCION PERIFERICOS 
 
 ### CAMARA OV7670DS
- La cámara se encarga de la captura de imagen inicial de las 6 caras del cubo en su estado revuelto para el posterior análisis de la posición de los colores.   
+ La cámara se encarga de la captura de imagen inicial de las 6 caras del cubo en su estado inicial para el posterior análisis de la posición de los colores.  
+
+Las fotografías serán tomadas en formato XXX y resolución XXX 
+
+Esta cámara no cuenta con memoria FIFO, por lo cual esta será implementada y diseñada con la ayuda de un computador.
+ 
 
 CAJA FUNCIONAL (IN/OUT) Camara_Driver
 
