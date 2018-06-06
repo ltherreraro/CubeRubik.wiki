@@ -8,7 +8,13 @@
 
 ## DESCRIPCIÓN GENERAL DEL SISTEMA
 
-El proyecto consiste en un robot con la capacidad para solucionar cubos Rubik automáticamente, este robot emplea 4 pinzas, 8 servo motores sg90 controlado por PWM, engranajes, una cámara OV2670DS de 2MP, un servo controlador pololu mini de 12 canales, una memoria sd e inteligencia artificial, la cual se encargará de determinar los pasos necesarios para la solución del cubo Rubik. 
+El proyecto consiste en un robot con la capacidad para solucionar cubos Rubik automáticamente, este robot emplea 4 pinzas, 8 servo motores sg90 controlado por PWM, engranajes, una cámara OV2670DS de 2MP, un servo controlador pololu mini de 12 canales, inteligencia artificial, la cual se encargará de determinar los pasos necesarios para la solución del cubo Rubik. 
+
+Utilizando la camara OV2670DS se tomaran las fotos de las 6 caras del cubo, con las cuales al ser analizadas daran la informacion de las posiciones iniciales en las que se encuentra cada color de cada cuadricula del cubo.
+
+Al ser tomada la fotografia por la camara, la informacion sera enviada a la memoria FIFO desde donde sera enviada a la computadora para su analisis. 
+
+Posteriormente esa informacion sera enviada al programa Cube explorer 5.13, que se encargara de arrojar el algoritmo de movimientos necesarios para resolver el cubo rubik, esta informacion es transmitida a los servomotores en su secuencia respectiva para que realicen los movimientos necesarios.
 
 ## DESCRIPCION PERIFERICOS 
 
