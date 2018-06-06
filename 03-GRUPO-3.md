@@ -22,7 +22,7 @@ Posteriormente esa información será enviada al programa Cube Explorer 5.13, qu
 ### CAMARA OV7670DS
  La cámara se encarga de la captura de imagen inicial de las 6 caras del cubo en su estado inicial para el posterior análisis de la posición de los colores.  
 
-Las fotografías serán tomadas en formato XXX y resolución XXX 
+Las fotografías serán tomadas en formato YUV y resolución 320x240
 
 Esta cámara no cuenta con memoria FIFO, por lo cual esta será implementada y diseñada con la ayuda de un computador.
  
