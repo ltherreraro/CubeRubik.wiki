@@ -35,6 +35,35 @@ CAJA /IN/OUT) FIFO
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/FIFO%20diagrama.jpg)
 
+### SERVOMOTORES MG90S
+
+ Se encargan del movimiento de intrada y salida de los brazos, ademas de los giros de 90 - 0 - (-90) grados de las pinzas del robot para el armado del cubo Rubik.   
+
+Todos los servos disponen de tres cables, dos para alimentación Vcc y Gnd (4.8 a 6 [V]) y un tercero para aplicar el tren de pulsos de control, que hace que el circuito de control diferencial interno ponga el servo en la posición indicada.
+
+La frecuencia usada para mandar la secuencia de pulsos al servomotor es de 50 Hz esto significa que cada ciclo dura 20 ms, Las duraciones de cada pulso se interpretan como comandos de posicionamiento del motor, mientras que los espacios entre cada pulso son despreciados.
+
+Los servomotores funcionan por medio de la modulación por ancho de pulsos (también conocida como PWM, siglas en inglés de pulse-width modulation) de una señal o fuente de energía es una técnica en la que se modifica el ciclo de trabajo de una señal periódica (una senoidal o una cuadrada, por ejemplo), ya sea para transmitir información a través de un canal de comunicaciones o para controlar la cantidad de energía que se envía a una carga.
+
+El ciclo de trabajo de una señal periódica es el ancho relativo de su parte positiva en relación con el período. Expresado matemáticamente:
+
+                                                  D = τ/T 
+    * D = es el ciclo de trabajo
+    * τ = tao es el tiempo en que la función es positiva (ancho del pulso)
+    * T = es el período de la función 
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/servomotores.png)
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/servo%20sg90%20y%20pwm.png)
+
+DIAGRAMA DE FLUJO SERVOMOTOR
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/DIAGRAMA%20FLUJO%20SERVOMOTOR.png)
+
+CAJA DRIVER SERVOMOTORES
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/driver%20servo.png)
+
 ### MEMORIA SD
  Esta memoria se empleará para el almacenamiento de las imágenes tomadas por la cámara como informacion necesaria para conocer la posicion inicial de los colores en el cubo y poder procedes a su solución.
 
@@ -47,6 +76,10 @@ _CAJA (IN/OUT) Driver micro SD_
 _CAJA FUNCIONAL (IN/OUT) micro SD_
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/Diagrama%20funcional%20MICRO%20SD.png)
+
+
+########## ANEXOS
+
 
 **_PROTOCOLO SPI_**
 
@@ -87,36 +120,6 @@ La manera en la cual estos dispositivos se conectan pueden ser de dos tipos: enc
 Por otro lado, en el tipo paralelo se utiliza un único mosi proviente del maestro en forma paralela hacia cada esclavo. Además, se adiciona una línea de selección de esclavo proveniente del maestro por cada esclavo que exista en el sistema.
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/spi%20tipo%20encadenado%20y%20paralelo.png)
-
-
-### SERVOMOTORES MG90S
-
- Se encargan del movimiento de intrada y salida de los brazos, ademas de los giros de 90 - 0 - (-90) grados de las pinzas del robot para el armado del cubo Rubik.   
-
-Todos los servos disponen de tres cables, dos para alimentación Vcc y Gnd (4.8 a 6 [V]) y un tercero para aplicar el tren de pulsos de control, que hace que el circuito de control diferencial interno ponga el servo en la posición indicada.
-
-La frecuencia usada para mandar la secuencia de pulsos al servomotor es de 50 Hz esto significa que cada ciclo dura 20 ms, Las duraciones de cada pulso se interpretan como comandos de posicionamiento del motor, mientras que los espacios entre cada pulso son despreciados.
-
-Los servomotores funcionan por medio de la modulación por ancho de pulsos (también conocida como PWM, siglas en inglés de pulse-width modulation) de una señal o fuente de energía es una técnica en la que se modifica el ciclo de trabajo de una señal periódica (una senoidal o una cuadrada, por ejemplo), ya sea para transmitir información a través de un canal de comunicaciones o para controlar la cantidad de energía que se envía a una carga.
-
-El ciclo de trabajo de una señal periódica es el ancho relativo de su parte positiva en relación con el período. Expresado matemáticamente:
-
-                                                  D = τ/T 
-    * D = es el ciclo de trabajo
-    * τ = tao es el tiempo en que la función es positiva (ancho del pulso)
-    * T = es el período de la función 
-
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/servomotores.png)
-
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/servo%20sg90%20y%20pwm.png)
-
-DIAGRAMA DE FLUJO SERVOMOTOR
-
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/DIAGRAMA%20FLUJO%20SERVOMOTOR.png)
-
-CAJA DRIVER SERVOMOTORES
-
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/driver%20servo.png)
 
 
 ### MODULO BLUETOOTH HC - 05
