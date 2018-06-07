@@ -93,68 +93,6 @@ Un GPIO es un pin genérico en un chip, cuyo comportamiento es controlable por e
 
 <img width="842" alt="gpio mm" src="https://user-images.githubusercontent.com/24497588/38167272-2ee529c4-34f8-11e8-98bb-4db35bef5179.png">
 
-## 3) Módulo de comunicación inalámbrica por Bluetooth
-
-![hc-06 picture](https://user-images.githubusercontent.com/24497588/36355417-d82ea266-14b0-11e8-8b5f-611d9828ebea.jpg)
-
-* Referencia: HC-06 Bluetooth Module
-* Protocolo de comunicación: UART
-* Datasheet: www.electronicoscaldas.com/datasheet/HC-Serial-Bluetooth-Products-User-Instructional-Manual_Wavesen.pdf
-* Precio: COP 15,000
-* Enlace de compra: https://articulo.mercadolibre.com.co/MCO-453222494-modulo-bluetooth-hc-06-arduino-_JM
-
-### Diagrama de Caja Negra
-
-![uart bb rev1](https://user-images.githubusercontent.com/24497588/36355493-14328448-14b2-11e8-9052-7f08852c1674.png)
-
-### Descripción Funcional
-
-_UART Tx:_
-
-![tx flow](https://user-images.githubusercontent.com/24497588/36355572-2ec609aa-14b3-11e8-9d65-a4eca2a05919.png)
-
-_UART Rx:_
-
-![rx flow](https://user-images.githubusercontent.com/24497588/36355573-36d75220-14b3-11e8-97a7-9ded3299ca49.png)
-
-### Descripción Estructural
-
-_UART Tx:_
-
-![tx structural](https://user-images.githubusercontent.com/24497588/36355590-7e09aa76-14b3-11e8-86a3-72c4ea375a7a.png)
-
-_UART Rx:_
-
-![rx structural](https://user-images.githubusercontent.com/24497588/36355589-7d342ca2-14b3-11e8-9924-e701ccb19739.png)
-
-### Mapa de Memoria
-
-<img width="843" alt="uart mm" src="https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/Camera/Mapa%20uart1.png">
-
-## 4) Módulo de Memoria: SSD Interna Nexys4 (SPI)
-
-* Referencia: S25FL032S
-* Protocolo de comunicación: SPI
-* Datasheet: https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/External%20Memory/002-00650_S25FL032P_32-Mbit_3.0_V_Flash_Memory_Dat-933047.pdf
-
-El protocolo SPI (Serial Peripheral Interface) es un estándar de comunicaciones, usado principalmente para la transferencia de información entre circuitos integrados en equipos electrónicos. Este protocolo es un estándar para controlar casi cualquier dispositivo electrónico digital que acepte comunicación sincrónica.
-
-### Diagrama de Caja Negra
-
-_Protocolo SPI:_
-
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/External%20Memory/Time%20diagram.png)
-
-<img width="946" alt="spi black box" src="https://user-images.githubusercontent.com/24497588/38167217-5e6264c4-34f7-11e8-9132-57b178988904.png">
-
-_SSD Interna Nexys4:_
-
-<img width="860" alt="artix 7 spi" src="https://user-images.githubusercontent.com/24497588/38167216-5e4e8f1c-34f7-11e8-9aea-151a13d1ccb0.png">
-
-### Mapa de Memoria
-
-<img width="842" alt="spi mm" src="https://user-images.githubusercontent.com/24497588/38167274-2f0d2cd0-34f8-11e8-931c-4d4beb725b6c.png">
-
 ## 5) Plan de trabajo
 
 <img width="935" alt="workplan" src="https://user-images.githubusercontent.com/24497588/38167387-f09e6390-34f9-11e8-9270-6e664843d535.png">
