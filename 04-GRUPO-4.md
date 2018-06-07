@@ -31,6 +31,10 @@ _Diagrama (Wishbone):_
 _FIFO:_
 ![fifo](https://user-images.githubusercontent.com/24497588/38167425-669fcca0-34fa-11e8-8e62-26dce5439efc.jpeg)
 
+_Mapa de memoria:_
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/Camera/Mapa%20FIFO1.png)
+
 ### Descripción Funcional
 
 _Camera Initialisation:_
@@ -125,7 +129,7 @@ _UART Rx:_
 
 ### Mapa de Memoria
 
-<img width="843" alt="uart mm" src="https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/Camera/Mapa%20uart.png">
+<img width="843" alt="uart mm" src="https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/Camera/Mapa%20uart1.png">
 
 ## 4) Módulo de Memoria: SSD Interna Nexys4 (SPI)
 
