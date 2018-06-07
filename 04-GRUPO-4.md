@@ -125,7 +125,7 @@ _UART Rx:_
 
 ### Mapa de Memoria
 
-<img width="843" alt="uart mm" src="https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/Servos/Mapa%20pwm.png">
+<img width="843" alt="uart mm" src="https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/Camera/Mapa%20uart.png">
 
 ## 4) Módulo de Memoria: SSD Interna Nexys4 (SPI)
 
