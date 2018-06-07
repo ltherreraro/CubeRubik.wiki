@@ -51,7 +51,7 @@ _Communication Protocol:_
 
 ### Mapa de Memoria
 
-<img width="804" alt="camera mm" src="https://user-images.githubusercontent.com/24497588/38167271-2ecf8254-34f8-11e8-8481-7ba615129152.png">
+<img width="375" alt="screenshot 2018-06-07 at 11 46 50" src="https://user-images.githubusercontent.com/24497588/41113922-925d591a-6a48-11e8-94b5-dccaebe67b14.png">
 
 ## 2) Módulo de Servomotores (PWM/GPIO)
 
