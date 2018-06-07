@@ -75,7 +75,7 @@ _Diagrama (Wishbone):_
 
 ### Mapa de Memoria
 
-<img width="626" alt="pwm mm" src="https://user-images.githubusercontent.com/24497588/38167273-2ef92fbe-34f8-11e8-8688-a306c589ac0d.png">
+<img width="626" alt="pwm mm" src="https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/Servos/Mapa%20pwm.png">
 
 ## 2.2) GPIO
 
