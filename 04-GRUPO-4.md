@@ -10,7 +10,6 @@
 * Reconocimiento de color y posición de cada pieza para determinar el estado inicial del cubo.
 * Aplicación del algoritmo para resolver el cubo de manera que no sea necesario registrar el estado actual del mismo después de cada movimiento.
 * Desarrollo del mecanismo que permite aplicar los algoritmos al cubo girando 90º una cara a la vez.
-* Comunicación inalámbrica para indicar los estados del robot.
 
 ## 1) Módulo de Cámara
 ![lsy201 picture](https://user-images.githubusercontent.com/24497588/36355300-125b8d52-14af-11e8-905d-5bcbfc8026aa.jpg)
