@@ -93,6 +93,6 @@ Un GPIO es un pin genérico en un chip, cuyo comportamiento es controlable por e
 
 <img width="842" alt="gpio mm" src="https://user-images.githubusercontent.com/24497588/38167272-2ee529c4-34f8-11e8-98bb-4db35bef5179.png">
 
-## 5) Plan de trabajo
+## 3) Plan de trabajo
 
 <img width="935" alt="workplan" src="https://user-images.githubusercontent.com/24497588/38167387-f09e6390-34f9-11e8-9270-6e664843d535.png">
