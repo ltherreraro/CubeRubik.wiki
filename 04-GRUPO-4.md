@@ -58,7 +58,7 @@ _Communication Protocol:_
 ![0002238_towerpro-mg996r-metal-gear-servo-motor](https://user-images.githubusercontent.com/24497588/36211943-a5ea9406-1170-11e8-99f3-9719c79c2da6.jpeg)
 
 * Referencia: MG996R
-* Protocolo de comunicación: PWM/GPIO
+* Protocolo de comunicación: PWM
 * Datasheet: www.electronicoscaldas.com/datasheet/MG996R_Tower-Pro.pdf
 * Precio (unidad): COP 23,200
 * Enlace de compra: https://www.ardobot.com/servomotor-mg996r-pi-oneria-metalica.html?___store=english&gclid=EAIaIQobChMI2L2Qytml2QIVEwaGCh2XgQbnEAQYASABEgJPOvD_BwE
@@ -80,18 +80,6 @@ _Diagrama (Wishbone):_
 ### Mapa de Memoria
 
 <img width="626" alt="pwm mm" src="https://github.com/ltherreraro/CubeRubik/blob/master/HW/04GRUPO4/Documentation/Servos/Mapa%20pwm.png">
-
-## 2.2) GPIO
-
-Un GPIO es un pin genérico en un chip, cuyo comportamiento es controlable por el usuario en tiempo de ejecución. Estos pines GPIO no tienen ningún propósito especial definido, y no se utilizan de forma predeterminada. 
-
-### Diagrama de Caja Negra
-
-<img width="523" alt="gpio bb diagram" src="https://user-images.githubusercontent.com/24497588/36355333-8bf055c6-14af-11e8-984e-75421aa79ba2.png">
-
-### Mapa de Memoria
-
-<img width="842" alt="gpio mm" src="https://user-images.githubusercontent.com/24497588/38167272-2ee529c4-34f8-11e8-98bb-4db35bef5179.png">
 
 ## 3) Plan de trabajo
 
