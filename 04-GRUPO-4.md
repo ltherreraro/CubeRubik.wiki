@@ -55,7 +55,7 @@ _Communication Protocol:_
 
 ## 2) Módulo de Servomotores (PWM/GPIO)
 
-![0002238_towerpro-mg996r-metal-gear-servo-motor](https://user-images.githubusercontent.com/24497588/36211943-a5ea9406-1170-11e8-99f3-9719c79c2da6.jpeg)
+<img width="259" alt="screenshot 2018-06-07 at 12 15 45" src="https://user-images.githubusercontent.com/24497588/41115319-c1612b3e-6a4c-11e8-97ab-3ea0186c84c5.png">
 
 * Referencia: SG90
 * Protocolo de comunicación: PWM
