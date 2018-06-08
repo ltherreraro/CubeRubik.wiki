@@ -22,7 +22,7 @@ Para el diseño he implementacion de este sistema se utilizo el procesador Latti
 
 Este es un prototipo de robot capaz de solucionar el cubo rubik. A continuación encontrara la información necesaria sobre los requisitos necesarios para la implementación del sistema y su manual de uso.
 
-2.i.  REQUISITOS DE SISTEMA
+2.I.  REQUISITOS DE SISTEMA
 
 *  Descargar he instalar el procesador LM32 y toolchains. Puede consultarlo en: https://github.com/Fabeltranm/lm32_soc_HDL/wiki/Instalación--y-configuración-del-Toolchain-para-el-procesador-LM32 
 *  Instalar GTKWave, iVerilog, Xilinx ISE DS 14.7, Python 2.7, Cutecom.
@@ -30,7 +30,7 @@ Este es un prototipo de robot capaz de solucionar el cubo rubik. A continuación
 *  Consultar y descargar el código fuente desde: https://github.com/ltherreraro/CubeRubik/tree/master/HW/03GRUPO3/02verilog
 *  Los archivos para la impresión de la estructura 3D puede descargarlos desde: http://www.otvinta.com/download12.html
 
-2.ii. USO PASO A PASO.
+2.II. USO PASO A PASO.
 
 a) Abrir el código fuente en la carpeta XXX.
 
