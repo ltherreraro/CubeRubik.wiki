@@ -17,7 +17,8 @@
 
 ## Componentes usados.
 ### Servomotor
-Referencias SG90S
-Información técnica https://engineering.tamu.edu/media/4247823/ds-servo-mg90s.pdf
-Protocolo de comunicaciones PWM.
+* Referencias SG90S
+* Información técnica https://engineering.tamu.edu/media/4247823/ds-servo-mg90s.pdf
+* Protocolo de comunicaciones PWM.
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/Documentos/pwm.png)
 
