@@ -38,7 +38,7 @@ c) Abrir el cutecom desde la consola.
 d) En XX  digite /dev/ttyUSB1  y de clic en XXX
 e) Ingrese el comando FF FO para retraer los brazos del robot y ubique el cubo.
 f) Ingrese el comando FE FO para que los brazos tomen el cubo.
-g) Ingrese el comando FI FO para que el robot inicie el proceso de fotografiado de las caras del cubo y genere el algoritmo de solución.
+g) Ingrese el comando FI FO inicia el proceso de fotografiado de las caras del cubo y genere el algoritmo de solución.
 h) Ingrese el comando FS FO para que el robot inicie la solución del cubo.
 
 
