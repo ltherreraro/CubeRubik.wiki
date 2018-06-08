@@ -101,8 +101,8 @@ Posteriormente se selecciona alguna de las siguientes funciones del código en P
 
 * `Calibrar`: Permite realizar ajustes en el ciclo útil de los servos, lo cual permite realizar una calibración en caso de ser necesario la sintaxis es: `calibrar dir (derecha, izquierda...) del brazo #(1,2,3,4) a valor(3 a 46).`
 * `Ver cubo`: ​Toma la foto de cada cara del cubo para determinar el estado inicial del cubo.
-* `Crear algoritmo`:​ Genera el algoritmo para solucionar el cubo. 
-* `Solucionar cubo`: ​Ejecuta el algoritmo generado.
+* `Crear algoritmo`:​ Genera el algoritmo para solucionar el cubo(depués de haber ejecutado "ver cubo"). 
+* `Solucionar cubo`: ​Ejecuta el algoritmo generado(después de haber ejecutado "crear algoritmo").
 
 ## 2. Especificaciones Técnicas
 
