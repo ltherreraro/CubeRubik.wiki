@@ -40,6 +40,8 @@ Este módulo está basado en un sensor de imagen de Omnivision OV760 (resolució
 
 #### Diagrama estructural camara.
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/Documentos/camara.png)
+##### Diagrama estructural FIFO.
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/Documentos/fifo.png)
 #### Mapa de memoria y Bus whisbone
 ##### Mapa de memoria
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/Documentos/mapcamara.png)
@@ -75,3 +77,17 @@ EL procesador LM32 es un procesador de 32 bits, que usa la interfaz esclavo-maes
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/Documentos/clases.png)
 
 ## Descripción de usuario
+El sistema es un robot con 4 brazos controlados por servomotores, que permiten movimientos individuales de izquierda, derecha, atras y adelante.\
+Las diferentes funciones del sistema son controladas por diferentes comandos:
+### FF0000F0
+Permite regresar todos los brazos a un estado donde el cubo esté totalmente suelto.
+### FE0000F0
+Permite agarrar el cubo con los 4 brazos.
+### FD{#brazo}{acción}F0
+Permite hacer acciones con el cubo. #brazo seleccióna uno de los 4 brazos, solo se puede seleccionar un solo brazo a la vez. "acción" elige lo que se desee hacer con el cubo, 00 derecha, 01 izquierda, 02 centro, 03 adelante y 04 atraz.
+### FC0000F0
+Toma una captura de imagen por medio de la cámara cuyos datos son enviados por el puerto serial y guardado en un archivo blanco.
+### FB0000F0
+Envía una señal de reset a la camara.
+### FA{arguments}F0.
+Permite calibración a los motores que manejan los brazos.
