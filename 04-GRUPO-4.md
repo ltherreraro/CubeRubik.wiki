@@ -379,6 +379,14 @@ Esta clase que hereda de la clase arm, cumple con la función de generar movimie
 
 * `Face1():` Este pone el cubo en la posición correcta para tomar las fotos. Va por paso que se ingresan en x, siendo el paso 1 la posición inicial(no hace nada) y el 7 el último paso.
 
+   _main.c_
+
+Es la función principal es ella se establecen cuales servos componen los brazos,  y la cual recibe por medio de UART el set de instrucciones y las ejecuta a través de las demás clases y módulos. Tiene la función instruccion(arm y, char x), la cual recibe un brazo y dependiendo del valor de la variable x, 0x10 para ejecutar el proceso de mover la mano hacia la derecha o 0x11 para la izquierda.
+
+Mueve el brazo correspondiente al set de instrucciones que se le envía desde Python, se utilizan las mismas direcciones que en el programa: Ra, R’, La, L’, Fa, F’, Ba, B’, Ua, U’, Da, D’.
+
+Como se comento anteriormente recibe una serie de instrucciones por medio de UART, a continuación se presenta qué acción ejecuta cada comando. 
+
 ## 5. Plan de trabajo
 
 <img width="935" alt="workplan" src="https://user-images.githubusercontent.com/24497588/38167387-f09e6390-34f9-11e8-9270-6e664843d535.png">
