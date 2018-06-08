@@ -16,14 +16,17 @@
 * Usar los comandos para mover el cubo, siguiento las instrucciones obtenidas por el algoritmo.
 
 ## Componentes usados.
-## Servomotor
+### Servomotor
 * Referencias SG90S
 * Información técnica https://engineering.tamu.edu/media/4247823/ds-servo-mg90s.pdf
 * Protocolo de comunicaciones PWM.
-### Diagrama estructural PWM.
+#### Diagrama estructural PWM.
 El driver del servomotor consta de una señal pwm, esta señal de periodo t=20 ms, donde su ciclo útil varia dependiendo de la posción requerida, según la hoja de datos, para la posición 0 grados "middle" se requiere un ciclo util de 1.5 ms. Para la posición 90 grados se requiere un ciclo útil de 2 ms "right". Para la posición -90 grados se requiere un ciclo útil de 1 ms "left".\
 Todos los servomotores requieren de alimentación de 5 V, con una fuente que pueda suministrarle a cada uno una corriente minima de 150 mA. 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/Documentos/pwm.png)
 
-### Mapa de memoria y Bus Wishbone para PWM 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/Documentos/mpwm.png)
+#### Mapa de memoria y Bus Wishbone para PWM 
+##### Mapa de memoria
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/Documentos/mappwm.png)
+#### Bus wishbone
+
