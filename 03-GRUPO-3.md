@@ -32,13 +32,13 @@ Este es un prototipo de robot capaz de solucionar el cubo rubik. A continuación
 
 ## 2.II. USO PASO A PASO.
 
-a) Abrir el código fuente en la carpeta XXX.
+a) Abrir el código fuente en la carpeta LM32.
 
 b) Abrir consola desde esa carpeta y ejecutar el comando: djtgcfg prog -d Nexys4DDR -i 0 -f system.bit
 
-c) Abrir el cutecom desde la consola y oprima el boton reset de la fpga.
+c) Abrir el cutecom desde la consola.
 
-d) En XX  digite /dev/ttyUSB1  y de clic en XXX
+d) Digite /dev/ttyUSB1  y de clic en OPEN DEVICE
 
 e) Ingrese el comando FF FO para retraer los brazos del robot y ubique el cubo.
 
@@ -63,7 +63,7 @@ FF = Home;  FE = Init;  FD = Movimiento individual;  FB = Tomar foto;  FS = Inic
 
 La cámara se encarga de la captura de imagen inicial de las 6 caras del cubo en su estado inicial para el posterior análisis de la posición de los colores.  
 
-Las fotografías serán tomadas en formato YUV y resolución 320x240
+Las fotografías serán tomadas en formato YUV y resolución 640x480 para un total de 307.200 pixeles.
 
 Esta cámara no cuenta con memoria FIFO, por lo cual esta será implementada y diseñada con la ayuda de un computador.
  
