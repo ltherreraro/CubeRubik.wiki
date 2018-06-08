@@ -73,3 +73,5 @@ EL procesador LM32 es un procesador de 32 bits, que usa la interfaz esclavo-maes
 *	output [7:0] pwm
 ### Diagramas UML
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/Documentos/clases.png)
+
+##Descripción de usuario
