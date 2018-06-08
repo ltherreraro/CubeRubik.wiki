@@ -322,6 +322,8 @@ Para el wishbone del PWM se utilizó la misma lógica que maneja el módulo UART
 
 ![pwm_wb](https://user-images.githubusercontent.com/24497588/38167426-66b5700a-34fa-11e8-8b88-114bf9d94f08.jpeg)
 
+Puesto que recibe dos señales de reloj, una para la escritura y otra para la lectura, se puede tanto escribir como leer simultáneamente. 
+
 ## 4. Software
 
 Para la implementación en software del PWM se crearon 3 clases en C++. Estas son: face, que hereda de arm, arm que hereda de pwm y pwm. 
