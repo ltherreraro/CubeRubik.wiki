@@ -121,8 +121,7 @@ DIAGRAMA DE FLUJO SERVOMOTOR
 
 CAJA DRIVER SERVOMOTORES
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/driver%20servo.png)
-
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/driver%20servomotor.png)
 
 
 ## MAPAS DE MEMORIA
