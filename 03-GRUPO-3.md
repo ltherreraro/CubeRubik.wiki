@@ -63,7 +63,7 @@ FF = Home;  FE = Init;  FD = Movimiento individual;  FB = Tomar foto;  FS = Inic
 
 La cámara se encarga de la captura de imagen inicial de las 6 caras del cubo en su estado inicial para el posterior análisis de la posición de los colores.  
 
-Las fotografías serán tomadas en formato YUV y resolución 640x480 para un total de 307.200 pixeles.
+Las fotografías serán tomadas en formato YUV y resolución 640x480 para un total de 307.200 pixeles; su velocidad de funcionamiento estara determinado por la frecuencia de la señal de reloj XCLK, la cual determinara la frecuencia de la señal PCLK, HREF, VSYN.
 
 Esta cámara no cuenta con memoria FIFO, por lo cual esta será implementada y diseñada con la ayuda de un computador.
  
@@ -81,6 +81,10 @@ la cámara proporciona imágenes de 8 bits de fotograma completo, submuestreados
 CAJA FUNCIONAL (IN/OUT) Camara_Driver
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/diagrama%20de%20bloques%20camara.png)
+
+# MEMORIA FIFO
+
+La memoria FIFO es un tipo de memoria First Input First Output, cuya velocidad de almacenamiento de entrada sera determinada por la señal PCLK y la velocidad de lectura de la información sera determinada por la señal rd.
 
 CAJA /IN/OUT) FIFO
 
