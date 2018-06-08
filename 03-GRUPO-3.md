@@ -26,7 +26,7 @@ Este es un prototipo de robot capaz de solucionar el cubo rubik. A continuación
 
 *  Descargar he instalar el procesador LM32 y toolchains. Puede consultarlo en: https://github.com/Fabeltranm/lm32_soc_HDL/wiki/Instalación--y-configuración-del-Toolchain-para-el-procesador-LM32 
 *  Instalar GTKWave, iVerilog, Xilinx ISE DS 14.7, Python 2.7, Cutecom.
-*  Instalar los drivers Adept y Runtime de Digilente para Nexys4DDR.
+*  Instalar los drivers Adept y Runtime de Digilente para Nexys4.
 *  Consultar y descargar el código fuente desde: https://github.com/ltherreraro/CubeRubik/tree/master/HW/03GRUPO3/02verilog
 *  Los archivos para la impresión de la estructura 3D puede descargarlos desde: http://www.otvinta.com/download12.html
 
@@ -132,6 +132,18 @@ Servomotores
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/mem_pwm.png)
  
+## WISHBONE
+
+Wishbone es la interfaz que permite la comunicación maestro-esclavo utilizada por el procesador LM32. Esta arquitetctura está diseñada para facilitar el tratamiento de los distintos periféricos del SoC. A continuación se muestra el esquema de conexión general de la interfaz; ésta fue implementada para los periféricos PWM y Cámara, además de la comunicación por UART.
+
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/wishbone.png)
+Conexiones del bus wishbone [Tomado de Datasheet]
+
 ## PLAN DE TRABAJO
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/Plan%2520de%2520Trabajo.pdf.png)
+
+
+
+
