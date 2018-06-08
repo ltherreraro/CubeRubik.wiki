@@ -26,6 +26,12 @@ Las fotografías serán tomadas en formato YUV y resolución 320x240
 
 Esta cámara no cuenta con memoria FIFO, por lo cual esta será implementada y diseñada con la ayuda de un computador.
  
+La camara OV7670DS es un sensor de imagen CMOS de bajo voltaje que ofrece la funcionalidad completa de una cámara VGA de un solo chip y un procesador de imágenes en un paquete de tamaño pequeño.
+
+la cámara proporciona imágenes de 8 bits de fotograma completo, submuestreados o en ventana en una amplia gama de formatos, controlados a través de la interfaz de bus de cámara en serie (SCCB).
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/especificaciones%20camara.png)
+
 
 CAJA FUNCIONAL (IN/OUT) Camara_Driver
 
