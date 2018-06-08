@@ -314,7 +314,7 @@ Donde:
 * `dato`: Su valor es 1 si existe al menos un valor en la pila, indica si hay datos en la pila.
 * `datout`: El dato de salida que se lee de la pila.
 
-![fifo black box](https://user-images.githubusercontent.com/24497588/41158839-07ecaa76-6af0-11e8-9d05-deb254ba2a52.jpg)
+<img width="410" alt="screenshot 2018-06-08 at 07 47 22" src="https://user-images.githubusercontent.com/24497588/41158920-498dcb90-6af0-11e8-8541-9237e1f06b57.png">
 
 _Wishbone_
 
