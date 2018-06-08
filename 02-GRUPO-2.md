@@ -50,5 +50,26 @@ Este módulo está basado en un sensor de imagen de Omnivision OV760 (resolució
 Se usa el puerto serial USB que posee la board Nexys4, el cual es un conversor serial a +12 -12.\
 La comunicación serial en este caso se hace por protocolo Uart, el cual se configura para enviar datos a 115200 baud.
 ### Mapa de memoria.
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/Documentos/mapuart.png)
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/Documentos/mapauart.png)
 
+## Descripción del procesador LM32
+EL procesador LM32 es un procesador de 32 bits, que usa la interfaz esclavo-maestro. Se usa el lenguaje de programación C o C++ para el manejo de software, donde el procesador posee un compilador para este tipo de lengujaes.
+### Esclavos
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/Documentos/esclavos.png)
+### Lista de puertos.
+*	input             clk
+*	output 	      led
+*	input             rst
+*       input             uart_rxd 
+*	output            uart_txd
+*	inout   [7:0]   gpio0_io
+*	input camara_href
+*	input camara_vsync
+*	input camara_pclk
+*	input [7:0] camara_data_in
+*	output camara_pwdn
+*	output camara_xclk
+*	output camara_rst
+*	output [7:0] pwm
+### Diagramas UML
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/Documentos/clases.png)
