@@ -86,6 +86,8 @@ CAJA /IN/OUT) FIFO
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/FIFO%20diagrama.jpg)
 
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/mapa%20memoria%20camara.png)
+
 ### SERVOMOTORES SG90
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/SG90.png)
