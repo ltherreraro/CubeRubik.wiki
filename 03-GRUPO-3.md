@@ -6,15 +6,30 @@
 ### 2 HAROLD FRANCISCO CAMPOS PATIÑO (hfcamposp@unal.edu.co)
 ### 3 SERGIO ANDRES LOZANO AVILA (sealozanoav@unel.edu.co)
 
-## DESCRIPCIÓN GENERAL DEL SISTEMA
+1. DESCRIPCIÓN GENERAL DEL SISTEMA
 
-El proyecto consiste en un robot con la capacidad para solucionar cubos Rubik automáticamente, este robot emplea 4 pinzas, 8 servo motores sg90 controlado por PWM, engranajes, una cámara OV2670DS de 2MP, un servo controlador pololu mini de 12 canales, inteligencia artificial, la cual se encargará de determinar los pasos necesarios para la solución del cubo Rubik. 
+Consiste en un robot con la capacidad para solucionar cubos Rubik automáticamente, este robot emplea 4 pinzas, 8 servo motores sg90 controlado por PWM, engranajes, una cámara OV2670DS de 2MP, inteligencia artificial, la cual se encargará de determinar los pasos necesarios para la solución del cubo Rubik. 
 
 Utilizando la cámara OV2670DS se tomaran las fotos de las 6 caras del cubo, con las cuales al ser analizadas darán la información de las posiciones iniciales en las que se encuentra cada color de cada cuadricula del cubo.
 
 Al ser tomada la fotografía por la cámara, la información será enviada a la memoria FIFO desde donde será enviada a la computadora para su análisis. 
 
 Posteriormente esa información será enviada al programa Cube Explorer 5.13, que se encargara de arrojar el algoritmo de movimientos necesarios para resolver el cubo rubik, esta información es transmitida a los servomotores en su secuencia respectiva para que realicen los movimientos necesarios.
+
+Para el diseño he implementacion de este sistema se utilizo el procesador Lattice Mico 32, el cual es ejecutado en una tarjeta Nexys4DDR de Xilinx.
+
+2. MANUAL DEL USUARIO.
+
+A continuación encontrara la información necesaria sobre los requisitos necesarios para la implementación del sistema y su manual de uso.
+
+2.i.  REQUISITOS DE SISTEMA
+
+	Descargar he instalar el procesador LM32 y toolchains. Puede consultarlo en: https://github.com/Fabeltranm/lm32_soc_HDL/wiki/Instalación--y-configuración-del-Toolchain-para-el-procesador-LM32 
+	Instalar GTKWave, iVerilog, Xilinx ISE DS 14.7, Python 2.7
+	Instalar los drivers Adept y Runtime de Digilente para Nexys4DDR.
+	Consultar y descargar el código fuente desde:
+
+
 
 
 ## DESCRIPCION PERIFERICOS 
