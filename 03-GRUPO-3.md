@@ -27,7 +27,7 @@ Este es un prototipo de robot capaz de solucionar el cubo rubik. A continuación
 *  Descargar he instalar el procesador LM32 y toolchains. Puede consultarlo en: https://github.com/Fabeltranm/lm32_soc_HDL/wiki/Instalación--y-configuración-del-Toolchain-para-el-procesador-LM32 
 *  Instalar GTKWave, iVerilog, Xilinx ISE DS 14.7, Python 2.7, Cutecom.
 *  Instalar los drivers Adept y Runtime de Digilente para Nexys4DDR.
-*  Consultar y descargar el código fuente desde: 
+*  Consultar y descargar el código fuente desde: https://github.com/ltherreraro/CubeRubik/tree/master/HW/03GRUPO3/02verilog
 *  Los archivos para la impresión de la estructura 3D puede descargarlos desde: http://www.otvinta.com/download12.html
 
 2.ii. USO PASO A PASO.
@@ -38,7 +38,7 @@ c) Abrir el cutecom desde la consola.
 d) En XX  digite /dev/ttyUSB1  y de clic en XXX
 e) Ingrese el comando FF FO para retraer los brazos del robot y ubique el cubo.
 f) Ingrese el comando FE FO para que los brazos tomen el cubo.
-g) Ingrese el comando FI FO para que el robot inicie el proceso de fotografiado de las caras del cubo.
+g) Ingrese el comando FI FO para que el robot inicie el proceso de fotografiado de las caras del cubo y genere el algoritmo de solución.
 h) Ingrese el comando FS FO para que el robot inicie la solución del cubo.
 
 
