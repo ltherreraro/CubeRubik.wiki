@@ -32,6 +32,8 @@ la cámara proporciona imágenes de 8 bits de fotograma completo, submuestreados
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/especificaciones%20camara.png)
 
+                  Diagrama de bloques funcional.
+
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/Diagrama%20de%20bloques%20funcional%20CAMARA.png)
 
 
