@@ -48,6 +48,12 @@ g) Ingrese el comando FB FO inicia el proceso de fotografiado de las caras del c
 
 h) Ingrese el comando FS FO para que el robot inicie la solución del cubo.
 
+# COMANDOS
+
+FF = Home;  FE = Init;  FD = Movimiento individual;  FB = Tomar foto;  FS = Iniciar solución; FO = Finalización del comando.  
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/TABLA%20COMANDOS.png)
+
  
 ## DESCRIPCION PERIFERICOS Y ESPECIFICACIÓNES TECNICAS.
 
@@ -107,11 +113,7 @@ CAJA DRIVER SERVOMOTORES
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/driver%20servo.png)
 
-# COMANDOS
 
-FF = Home;  FE = Init;  FD = Movimiento individual;  FB = Tomar foto;  FS = Iniciar solución; FO = Finalización del comando.  
-
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/TABLA%20COMANDOS.png)
 
 ## MAPAS DE MEMORIA
 
