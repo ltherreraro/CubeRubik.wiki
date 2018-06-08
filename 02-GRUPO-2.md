@@ -40,3 +40,8 @@ Este módulo está basado en un sensor de imagen de Omnivision OV760 (resolució
 
 #### Diagrama estructural camara.
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/Documentos/camara.png)
+#### Mapa de memoria y Bus whisbone
+##### Mapa de memoria
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/Documentos/mapcamara.png)
+##### Wishbone camara
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/Documentos/wbcamara.png)
