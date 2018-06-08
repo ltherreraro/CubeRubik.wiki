@@ -6,7 +6,7 @@
 ### 2 HAROLD FRANCISCO CAMPOS PATIÑO (hfcamposp@unal.edu.co)
 ### 3 SERGIO ANDRES LOZANO AVILA (sealozanoav@unel.edu.co)
 
-1. DESCRIPCIÓN GENERAL DEL SISTEMA
+## 1. DESCRIPCIÓN GENERAL DEL SISTEMA
 
 Consiste en un robot con la capacidad para solucionar cubos Rubik automáticamente, este robot emplea 4 pinzas, 8 servo motores sg90 controlado por PWM, engranajes, una cámara OV2670DS de 2MP, inteligencia artificial, la cual se encargará de determinar los pasos necesarios para la solución del cubo Rubik. 
 
@@ -18,11 +18,11 @@ Posteriormente esa información será enviada al programa Cube Explorer 5.13, qu
 
 Para el diseño he implementacion de este sistema se utilizo el procesador Lattice Mico 32, el cual es ejecutado en una tarjeta Nexys4DDR de Xilinx.
 
-2. MANUAL DEL USUARIO.
+## 2. MANUAL DEL USUARIO.
 
 Este es un prototipo de robot capaz de solucionar el cubo rubik. A continuación encontrara la información necesaria sobre los requisitos necesarios para la implementación del sistema y su manual de uso.
 
-2.I.  REQUISITOS DE SISTEMA
+## 2.I.  REQUISITOS DE SISTEMA
 
 *  Descargar he instalar el procesador LM32 y toolchains. Puede consultarlo en: https://github.com/Fabeltranm/lm32_soc_HDL/wiki/Instalación--y-configuración-del-Toolchain-para-el-procesador-LM32 
 *  Instalar GTKWave, iVerilog, Xilinx ISE DS 14.7, Python 2.7, Cutecom.
@@ -30,13 +30,13 @@ Este es un prototipo de robot capaz de solucionar el cubo rubik. A continuación
 *  Consultar y descargar el código fuente desde: https://github.com/ltherreraro/CubeRubik/tree/master/HW/03GRUPO3/02verilog
 *  Los archivos para la impresión de la estructura 3D puede descargarlos desde: http://www.otvinta.com/download12.html
 
-2.II. USO PASO A PASO.
+## 2.II. USO PASO A PASO.
 
 a) Abrir el código fuente en la carpeta XXX.
 
 b) Abrir consola desde esa carpeta y ejecutar el comando: djtgcfg prog -d Nexys4DDR -i 0 -f system.bit
 
-c) Abrir el cutecom desde la consola.
+c) Abrir el cutecom desde la consola y oprima el boton reset de la fpga.
 
 d) En XX  digite /dev/ttyUSB1  y de clic en XXX
 
@@ -48,16 +48,12 @@ g) Ingrese el comando FI FO inicia el proceso de fotografiado de las caras del c
 
 h) Ingrese el comando FS FO para que el robot inicie la solución del cubo.
 
-
  
-
-
-
-
-## DESCRIPCION PERIFERICOS 
+## DESCRIPCION PERIFERICOS Y ESPECIFICACIÓNES TECNICAS.
 
 ### CAMARA OV7670DS
- La cámara se encarga de la captura de imagen inicial de las 6 caras del cubo en su estado inicial para el posterior análisis de la posición de los colores.  
+
+La cámara se encarga de la captura de imagen inicial de las 6 caras del cubo en su estado inicial para el posterior análisis de la posición de los colores.  
 
 Las fotografías serán tomadas en formato YUV y resolución 320x240
 
