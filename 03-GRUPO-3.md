@@ -32,13 +32,20 @@ Este es un prototipo de robot capaz de solucionar el cubo rubik. A continuación
 
 2.ii. USO PASO A PASO.
 
-a) Abrir el código fuente en la carpeta XXX .
+a) Abrir el código fuente en la carpeta XXX.
+
 b) Abrir consola desde esa carpeta y ejecutar el comando: djtgcfg prog -d Nexys4DDR -i 0 -f system.bit
+
 c) Abrir el cutecom desde la consola.
+
 d) En XX  digite /dev/ttyUSB1  y de clic en XXX
+
 e) Ingrese el comando FF FO para retraer los brazos del robot y ubique el cubo.
+
 f) Ingrese el comando FE FO para que los brazos tomen el cubo.
+
 g) Ingrese el comando FI FO inicia el proceso de fotografiado de las caras del cubo y genere el algoritmo de solución.
+
 h) Ingrese el comando FS FO para que el robot inicie la solución del cubo.
 
 
