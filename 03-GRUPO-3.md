@@ -59,6 +59,8 @@ FF = Home;  FE = Init;  FD = Movimiento individual;  FB = Tomar foto;  FS = Inic
 
 ### CAMARA OV7670DS
 
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/CAMARA%20OV7670DS.jpg)
+
 La cámara se encarga de la captura de imagen inicial de las 6 caras del cubo en su estado inicial para el posterior análisis de la posición de los colores.  
 
 Las fotografías serán tomadas en formato YUV y resolución 320x240
