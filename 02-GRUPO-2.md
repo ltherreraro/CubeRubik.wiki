@@ -45,3 +45,10 @@ Este módulo está basado en un sensor de imagen de Omnivision OV760 (resolució
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/Documentos/mapcamara.png)
 ##### Wishbone camara
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/Documentos/wbcamara.png)
+
+### Puerto Serial
+Se usa el puerto serial USB que posee la board Nexys4, el cual es un conversor serial a +12 -12.\
+La comunicación serial en este caso se hace por protocolo Uart, el cual se configura para enviar datos a 115200 baud.
+### Mapa de memoria.
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/02GRUPO2/Documentos/mapuart.png)
+
