@@ -44,7 +44,7 @@ e) Ingrese el comando FF FO para retraer los brazos del robot y ubique el cubo.
 
 f) Ingrese el comando FE FO para que los brazos tomen el cubo.
 
-g) Ingrese el comando FI FO inicia el proceso de fotografiado de las caras del cubo y genere el algoritmo de solución.
+g) Ingrese el comando FB FO inicia el proceso de fotografiado de las caras del cubo y genere el algoritmo de solución.
 
 h) Ingrese el comando FS FO para que el robot inicie la solución del cubo.
 
@@ -107,7 +107,9 @@ CAJA DRIVER SERVOMOTORES
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/driver%20servo.png)
 
+# COMANDOS
 
+FF = Home;  FE = Init;  FD = Movimiento individual;  FB = Tomar foto;  FS = Iniciar solución; FO = Finalización del comando.  
 
 
 
