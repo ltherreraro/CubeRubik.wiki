@@ -85,9 +85,9 @@ Permite regresar todos los brazos a un estado donde el cubo esté totalmente sue
 Permite agarrar el cubo con los 4 brazos.
 ### FD{#brazo}{acción}F0
 Permite hacer acciones con el cubo. #brazo seleccióna uno de los 4 brazos, solo se puede seleccionar un solo brazo a la vez. "acción" elige lo que se desee hacer con el cubo, 00 derecha, 01 izquierda, 02 centro, 03 adelante y 04 atraz.
-### C
+### c
 Toma una captura de imagen por medio de la cámara cuyos datos son enviados por el puerto serial y guardado en un archivo blanco.
-### FB0000F0
+### r
 Envía una señal de reset a la camara.
 ### FA{arguments}F0.
 Permite calibración a los motores que manejan los brazos.
