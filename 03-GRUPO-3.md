@@ -80,7 +80,7 @@ la cámara proporciona imágenes de 8 bits de fotograma completo, submuestreados
 
 CAJA FUNCIONAL (IN/OUT) Camara_Driver
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/Diagrama%20driver%20camara.jpg)
+
 
 CAJA /IN/OUT) FIFO
 
