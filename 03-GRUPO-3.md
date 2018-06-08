@@ -84,7 +84,9 @@ CAJA /IN/OUT) FIFO
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/FIFO%20diagrama.jpg)
 
-### SERVOMOTORES MG90S
+### SERVOMOTORES SG90
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/SG90.png)
 
  Se encargan del movimiento de intrada y salida de los brazos, ademas de los giros de 90 - 0 - (-90) grados de las pinzas del robot para el armado del cubo Rubik.   
 
@@ -101,9 +103,13 @@ El ciclo de trabajo de una señal periódica es el ancho relativo de su parte po
     * τ = tao es el tiempo en que la función es positiva (ancho del pulso)
     * T = es el período de la función 
 
+MOVIMIENTO SERVOMOTORES.
+
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/servomotores.png)
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/servo%20sg90%20y%20pwm.png)
+DIAGRAMA DE TIEMPOS DEL SERVOMOTOR
+
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/DIAGRAMA%20DE%20TIEMPOS%20SERVO.png)
 
 DIAGRAMA DE FLUJO SERVOMOTOR
 
